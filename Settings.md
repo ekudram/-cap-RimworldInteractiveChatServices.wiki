@@ -1,13 +1,8 @@
 Configure RICS to match your streaming needs:
 
-Global - Core mod settings
-
-Twitch - Twitch integration configuration
-
-YouTube - YouTube integration (OAuth currently disabled)
-
-Kick - Coming soon!
-
-Economy - Currency and pricing systems
-
-Game Events - Event frequency and customization
+- **[Global](SettingsGlobal)** - Core mod settings
+- **[Twitch](SettingsTwitch)** - Twitch integration configuration  
+- **[YouTube](SettingsYouTube)** - YouTube integration (OAuth currently disabled)
+- **[Kick](SettingsKick)** - Coming soon!
+- **[Economy](SettingsEnconomy)** - Currency and pricing systems
+- **[Game Events](SettingsGameEvents)** - Event frequency and customization
