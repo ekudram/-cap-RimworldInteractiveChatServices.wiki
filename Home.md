@@ -116,7 +116,7 @@ Customization - Use Editors to tailor the experience to your colony
 Stream - Share your command list with viewers and start interacting!
 
 Support
-Bug Reports: [GitHub Issues](https://github.com/your-repo/issues)
+Bug Reports: [GitHub Issues](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/issues)
 
 Suggestions: [GitHub Discussions](https://github.com/your-repo/discussions)
 
