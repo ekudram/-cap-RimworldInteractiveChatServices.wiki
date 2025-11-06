@@ -77,3 +77,29 @@ The Global Settings tab contains core configuration options for the RICS mod, in
 ## 💡 Recommended Configuration
 
 ### For New Users
+
+Debug Logging: Disabled
+Log Messages: Enabled
+Message Cooldown: 2 seconds
+Command Prefix: !
+Purchase Prefix: $
+
+### For Large Streams
+
+Debug Logging: Disabled
+Log Messages: Disabled (for performance)
+Message Cooldown: 3-5 seconds
+Command Prefix: !
+Purchase Prefix: $ (encouraged to reduce !buy spam)
+
+---
+
+## 🔄 Related Settings
+
+- **[Economy Settings](SettingsEconomy)** - Configure coins, karma, and rewards
+- **[Twitch Settings](SettingsTwitch)** - Platform-specific configuration
+- **[Event Settings](SettingsGameEvents)** - Cooldowns and event management
+
+---
+
+**Next**: [Twitch Settings](SettingsTwitch) - Configure Twitch integration and bot connection
