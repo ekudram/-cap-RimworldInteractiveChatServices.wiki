@@ -211,6 +211,3 @@ Traits automatically modify pawn skills when added/removed:
 - 👤 [`!pawn`](Pawn-Command) - Get a new pawn with specific traits
 
 **Next**: [Economy Commands](Economy-Commands) → Learn about coins, karma, and purchasing power
-```
-
-This page provides viewers with everything they need to effectively use trait commands, from basic syntax to advanced strategy, with plenty of practical examples and emojis for visual appeal! 🎯
