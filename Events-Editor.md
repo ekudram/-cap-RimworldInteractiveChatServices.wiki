@@ -110,7 +110,7 @@ The Events Editor allows you to configure which game events viewers can purchase
 
 ## Usage Tips 💡
 
-- **Safety First** 🛡️ - Core RimWorld events start disabled to prevent colony destruction
+- **Safety First** 🛡️ - Modded events start disabled to prevent colony destruction
 - **Progressive Enablement** 📈 - Enable events gradually as your colony grows stronger
 - **Karma Balance** ⚖️ - Use karma types to encourage/discourage certain event types
 - **Cost Scaling** 💎 - Price dangerous events higher to limit frequency
