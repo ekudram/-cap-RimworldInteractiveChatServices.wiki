@@ -24,7 +24,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 
 ### 🛒 [Purchase Commands](Purchase-Commands)
 - 🛍️ `!buy` - Purchase items from store
-- 👤 `!pawn` - Buy a pawn and join colony
+- 👤 [!pawn](Pawn-Purchase-Command) - Buy a pawn and join colony
 - ⚡ `!use` - Use items immediately
 - 🛡️ `!equip` - Equip weapons/tools
 - 👕 `!wear` - Wear apparel items
