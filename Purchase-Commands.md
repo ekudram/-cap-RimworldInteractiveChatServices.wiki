@@ -50,6 +50,9 @@ Purchase commands allow viewers to buy items, equipment, and services for their 
 **Material Examples:** `steel`, `plasteel`, `cloth`, `leather`, `wood`, `components`
 
 ### 👤 `!pawn` - Purchase Pawn
+
+[Pawn Purchase Details](Pawn-Purchase-Command)
+
 **Usage:** `!pawn <race> [xenotype] [gender] [age]`
 
 **Examples:**
