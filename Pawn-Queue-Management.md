@@ -63,7 +63,7 @@ The Pawn Queue Management window serves as the central hub for handling viewer p
 ## 🚀 Usage Guide
 
 ### 🔄 Basic Workflow
-```markdown
+
 1. **Open Dialog** → Main Menu > RICS > Pawn Queue Management
 2. **Select Pawn** → Click available pawn from left panel
 3. **Choose Viewer** → Either:
