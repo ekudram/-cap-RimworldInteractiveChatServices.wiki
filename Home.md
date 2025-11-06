@@ -4,8 +4,10 @@ https://via.placeholder.com/150x150?text=RICS
 ## Introduction
 Welcome to the official wiki for Rimworld Interactive Chat Services (RICS), a comprehensive mod that allows Twitch and YouTube viewers to interact with your RimWorld game in real-time. With RICS, your chat can purchase items, trigger events, manage pawns, and much more, creating an engaging interactive streaming experience.
 
+***
+
 ## Quick Navigation
-1. [Settings](https://settings/)
+### 1. [Settings](https://settings/)
 * Configure RICS to match your streaming needs:
 * Global - Core mod settings
 * Twitch - Twitch integration configuration
@@ -14,28 +16,19 @@ Welcome to the official wiki for Rimworld Interactive Chat Services (RICS), a co
 * Economy - Currency and pricing systems
 * Game Events - Event frequency and customization
 
-2. [Editors](https://editors/)
-In-game editor windows for fine-tuning your interactive experience:
+### 2. [Editors](https://editors/)
+* In-game editor windows for fine-tuning your interactive experience:
+* Store Editor - Manage purchasable items
+* Traits Editor - Customize available traits
+* Weather Editor - Control weather events
+* Events Editor - Manage game events
+* Viewer Management - Handle viewer data and permissions
+* Command Editor - Customize chat commands
+* Pawn Races - Configure pawn types and Xenotypes (DLC)
+* Pawn Queue Management - Manage viewer pawn assignments
+* Quality and Research Settings - Balance game progression
 
-Store Editor - Manage purchasable items
-
-Traits Editor - Customize available traits
-
-Weather Editor - Control weather events
-
-Events Editor - Manage game events
-
-Viewer Management - Handle viewer data and permissions
-
-Command Editor - Customize chat commands
-
-Pawn Races - Configure pawn types and Xenotypes (DLC)
-
-Pawn Queue Management - Manage viewer pawn assignments
-
-Quality and Research Settings - Balance game progression
-
-3. [Commands](https://commands/)
+### 3. [Commands](https://commands/)
 Complete list of chat commands organized by category:
 
 Shortcut Commands
