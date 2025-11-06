@@ -1,4 +1,3 @@
-```markdown
 # 👤 Pawn Purchase Command
 
 The `!pawn` command allows viewers to purchase and customize their own colonist pawns to join the streamer's colony. This is one of the most powerful commands in the RICS mod system.
