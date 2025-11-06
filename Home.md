@@ -11,7 +11,7 @@ Welcome to the official wiki for **Rimworld Interactive Chat Services (RICS)**, 
 
 ### 1. [Settings](Settings)
 Configure RICS to match your streaming needs:
-- **Global(SettingsGlobal)** - Core mod settings
+- **[Global](SettingsGlobal)** - Core mod settings
 - **Twitch** - Twitch integration configuration  
 - **YouTube** - YouTube integration (OAuth currently disabled)
 - **Kick** - Coming soon!
