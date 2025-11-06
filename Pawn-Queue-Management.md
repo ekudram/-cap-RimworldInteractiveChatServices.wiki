@@ -137,4 +137,3 @@ When you send a pawn offer:
 * 💬 [Chat Commands](https://chat-commands/) - Viewer !joinqueue command details
 * 🏪 [Store Editor](https://store-editor/) - Set up pawn assignment costs
 
-Next: [Pawn Assignment System](https://pawn-assignment-system/) → Learn how accepted pawns integrate with your colony
