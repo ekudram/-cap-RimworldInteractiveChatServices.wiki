@@ -32,7 +32,7 @@ In-game editor windows for fine-tuning your interactive experience:
 - **Quality and Research Settings** - Balance game progression
 
 ### 3. [Commands](Commands)
-Complete list of chat commands organized by category:
+Complete list of chat commands organized by category.
 
 ---
 
