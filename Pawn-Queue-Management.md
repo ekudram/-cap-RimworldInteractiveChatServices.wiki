@@ -132,9 +132,9 @@ When you send a pawn offer:
 **"Offer failed"** → Check username spelling and chat connection
 
 🔗 Related Links
-👥 [Viewer Management](https://viewer-management/) - Overall viewer system overview
-⚙️ [Global Settings](https://global-settings/) - Configure pawn offer timeouts
-💬 [Chat Commands](https://chat-commands/) - Viewer !joinqueue command details
-🏪 [Store Editor](https://store-editor/) - Set up pawn assignment costs
+* 👥 [Viewer Management](https://viewer-management/) - Overall viewer system overview
+* ⚙️ [Global Settings](https://global-settings/) - Configure pawn offer timeouts
+* 💬 [Chat Commands](https://chat-commands/) - Viewer !joinqueue command details
+* 🏪 [Store Editor](https://store-editor/) - Set up pawn assignment costs
 
 Next: [Pawn Assignment System](https://pawn-assignment-system/) → Learn how accepted pawns integrate with your colony
