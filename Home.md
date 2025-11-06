@@ -11,12 +11,13 @@ Welcome to the official wiki for **Rimworld Interactive Chat Services (RICS)**, 
 
 ### 1. [Settings](Settings)
 Configure RICS to match your streaming needs:
+
 - **[Global](SettingsGlobal)** - Core mod settings
-- **Twitch** - Twitch integration configuration  
-- **YouTube** - YouTube integration (OAuth currently disabled)
-- **Kick** - Coming soon!
-- **Economy** - Currency and pricing systems
-- **Game Events** - Event frequency and customization
+- **[Twitch](SettingsTwitch)** - Twitch integration configuration  
+- **[YouTube](SettingsYouTube)** - YouTube integration (OAuth currently disabled)
+- **[Kick](SettingsKick)** - Coming soon!
+- **[Economy](SettingsEnconomy)** - Currency and pricing systems
+- **[Game Events](SettingsGameEvents)** - Event frequency and customization
 
 ### 2. [Editors](Editors)
 In-game editor windows for fine-tuning your interactive experience:
