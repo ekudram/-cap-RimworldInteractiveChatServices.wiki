@@ -106,7 +106,7 @@ Most commands follow these patterns:
 
 ## Examples:
 
-!buy assault_rifle excellent 1
+* !buy assault_rifle excellent 1
 * !mypawn skills
 * !event psychic_soothe
 * !lookup item medicine
