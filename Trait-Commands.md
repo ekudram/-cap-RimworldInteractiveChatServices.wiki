@@ -1,4 +1,3 @@
-```markdown
 # 🧬 Trait Commands
 
 ![Trait System](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/images/trait-system.png)
