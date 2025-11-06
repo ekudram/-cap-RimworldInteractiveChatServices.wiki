@@ -1,92 +1,128 @@
-## Commands Overview
+# 🎮 Chat Commands Index
 
-### 🛠️ Mod/Admin Commands
+Welcome to the complete command reference for the RICS mod! This index organizes all available chat commands by category for easy navigation.
+
+---
+
+## 📋 Command Categories
+
+### 👑 [Moderator Commands](Moderator-Commands)
 *`(Moderator/Admin permissions required)`*
+- 🪙 `!givecoins` - Give coins to viewers
+- 🎁 `!giftcoins` - Transfer coins between viewers  
+- ⚖️ `!setkarma` - Set viewer karma levels
+- 🔄 `!togglecoins` - Toggle coin earning system
 
-| Command | Description | Permission |
-|---------|-------------|------------|
-| `!givecoins [user] [amount]` | Give coins to a viewer | Moderator |
-| `!giftcoins [from] [to] [amount]` | Transfer coins between viewers | Moderator |
-| `!setkarma [user] [amount]` | Set karma for a viewer | Moderator |
-| `!togglecoins` | Toggle coin earning on/off | Moderator |
+### 💰 [Economy Commands](Economy-Commands)
+- 💳 `!bal` - Check your coin balance
+- ❓ `!whatiskarma` - Learn about karma system
 
-### 👤 Viewer Economy Commands
-| Command | Description | Cooldown |
-|---------|-------------|----------|
-| `!bal` | Check your coin balance | 5s |
-| `!whatiskarma` | Explain what karma is | 5s |
+### 🧬 [Trait Commands](Trait-Commands)
+- 🔍 `!trait` - Look up trait information
+- ➕ `!addtrait` - Add traits to your pawn
+- ➖ `!removetrait` - Remove traits from pawn
 
-### 🧬 Trait Commands
-| Command | Description | Usage |
-|---------|-------------|-------|
-| `!trait [trait]` | Look up trait information | `!trait Tough` |
-| `!addtrait [trait]` | Add trait to your pawn | `!addtrait Jogger` |
-| `!removetrait [trait]` | Remove trait from your pawn | `!removetrait Lazy` |
+### 🛒 [Purchase Commands](Purchase-Commands)
+- 🛍️ `!buy` - Purchase items from store
+- 👤 `!pawn` - Buy a pawn and join colony
+- ⚡ `!use` - Use items immediately
+- 🛡️ `!equip` - Equip weapons/tools
+- 👕 `!wear` - Wear apparel items
+- 🎒 `!backpack` - Add to pawn inventory
+- 🏥 `!surgery` - Queue implant surgeries
 
-### 🛒 Purchase Commands
-| Command | Description | Usage Examples |
-|---------|-------------|---------------|
-| `!buy [item]` | Purchase items from store | `!buy pistol` |
-| `!pawn` | Purchase a pawn and join colony | `!pawn` |
-| `!use [item]` | Use item immediately | `!use medicine` |
-| `!equip [item]` | Equip item to pawn | `!equip knife` |
-| `!wear [apparel]` | Wear apparel | `!wear jacket` |
-| `!backpack [item]` | Add to pawn's inventory | `!backpack meals` |
-| `!surgery [implant]` | Queue surgery for implant | `!surgery bionic arm` |
+### 🌪️ [Event Commands](Event-Commands)
+- 🎭 `!event` - Trigger game events
+- ☀️ `!weather` - Change weather conditions
+- 🎖️ `!militaryaid` - Call reinforcements
+- ⚔️ `!raid` - Trigger hostile raids
+- 📚 `!raidinfo` - Raid type information
 
-### 🌪️ Event Commands
-| Command | Description | Type |
-|---------|-------------|------|
-| `!event [event]` | Trigger game events | Event |
-| `!weather [type]` | Change weather | Standard |
-| `!militaryaid` | Call friendly reinforcements | Event |
-| `!raid` | Call hostile raid | Event |
-| `!raidinfo` | Show raid type information | Info |
+### ℹ️ [Information Commands](Information-Commands)
+- 📦 `!items` - List purchasable items
+- ℹ️ `!modinfo` - Show mod information
+- ❓ `!help` - Display usage instructions
+- 📋 `!commands` - List all commands
+- 🔎 `!lookup` - Search items/events/traits
 
-### ℹ️ Information Commands
-| Command | Description |
-|---------|-------------|
-| `!items` | List purchasable items |
-| `!modinfo` | Show mod information |
-| `!help` | Display usage instructions |
-| `!commands` | List all available commands |
-| `!lookup [type] [name]` | Search store items, events, weather, or traits |
+### 👥 [Pawn Management](Pawn-Management-Commands)
+- 👤 `!mypawn` - Show pawn information
+- 🚪 `!leave` - Release assigned pawn
+- 💖 `!revivepawn` - Revive deceased pawns
+- 🩹 `!healpawn` - Heal pawn injuries
 
-### 👥 Pawn Management Commands
-| Command | Description |
-|---------|-------------|
-| `!mypawn` | Show your pawn information |
-| `!leave` | Release your assigned pawn |
-| `!revivepawn [target]` | Revive pawn (self/viewer/all) |
-| `!healpawn [target]` | Heal pawn injuries |
+### 📊 [Queue Commands](Queue-Commands)
+- ➕ `!join` - Join pawn queue
+- 🚫 `!leavequeue` - Leave pawn queue
+- 📊 `!queuestatus` - Check queue position
+- ✅ `!acceptpawn` - Accept pawn offers
 
-### 📋 Pawn Queue Commands
-| Command | Description |
-|---------|-------------|
-| `!join` | Join pawn queue |
-| `!leavequeue` | Leave pawn queue |
-| `!queuestatus` | Check queue position |
-| `!acceptpawn` | Accept pawn offer |
+### 💬 [Social Commands](Social-Commands)
+- 💬 `!chitchat` - Casual conversation
+- 🗣️ `!deeptalk` - Meaningful discussions
+- 😠 `!insult` - Insult other colonists
+- 😘 `!flirt` - Romantic interactions
+- 🤗 `!reassure` - Comfort colonists
+- 🐾 `!nuzzle` - Affectionate interactions
+- 🐶 `!animalchat` - Talk with animals
 
-### 💬 Social Interaction Commands
-| Command | Description | Cost |
-|---------|-------------|------|
-| `!chitchat` | Chat with colonist | 10 coins |
-| `!deeptalk` | Deep conversation | 15 coins |
-| `!insult` | Insult colonist | 5 coins + 5 karma |
-| `!flirt` | Flirt with colonist | 20 coins |
-| `!reassure` | Reassure colonist (Ideology) | 12 coins |
-| `!nuzzle` | Nuzzle with colonist | 8 coins |
-| `!animalchat` | Chat with animal | 10 coins |
+### 💍 [Advanced Social](Advanced-Social-Commands)
+- 💒 `!marry` - Marriage proposals
+- 🤝 `!buildrapport` - Build relationships
+- ✝️ `!convert` - Ideology conversion
 
-### 💍 Advanced Social Commands
-| Command | Description | Requirements |
-|---------|-------------|--------------|
-| `!marry` | Propose marriage | 50 coins + 10 karma |
-| `!buildrapport` | Build rapport | 25 coins |
-| `!convert` | Convert ideology (Ideology) | 30 coins + 15 karma |
+### 🧪 [Test Commands](Test-Commands)
+- 👋 `!hello` - Simple test command
 
-### 🧪 Test Command
-| Command | Description |
-|---------|-------------|
-| `!hello` | Simple test command |
+---
+
+## 🚀 Quick Start Guide
+
+### For New Viewers:
+1. **Check your balance** → `!bal`
+2. **Get a pawn** → `!pawn` or `!join` for queue
+3. **Buy gear** → `!buy pistol` or `!wear jacket`
+4. **Interact** → `!chitchat` or `!flirt`
+
+### For Streamers:
+- **Manage economy** → Use moderator commands
+- **Control events** → Monitor `!event` and `!raid` usage
+- **Queue management** → Use Pawn Queue Management dialog
+
+### Economy Basics:
+- 💰 **Coins** - Earned from chat activity, used for purchases
+- ⚖️ **Karma** - Affects coin rewards, gained from positive activity
+- 🛒 **Store** - Buy items, pawns, and services
+
+---
+
+## 🔧 Command Syntax
+
+Most commands follow these patterns:
+```bash
+`!command [target] [options]`
+`!command [subcommand] [parameters]`
+`!command [item_name] [quantity] [quality]`
+
+## Examples:
+
+!buy assault_rifle excellent 1
+* !mypawn skills
+* !event psychic_soothe
+* !lookup item medicine
+
+## ⚙️ Configuration Notes
+
+* Cooldowns - Most commands have 5-second cooldowns
+* Permissions - Some commands require moderator status
+* DLC Requirements - Certain commands need Royalty/Ideology/Biotech
+* Costs - Social interactions and events cost coins/karma
+
+
+## 🔗 Related Pages
+
+* [Getting Started](https://getting-started/) - New user guide
+* [Economy System](https://economy-system/) - Coins and karma explained
+* [Pawn System](https://pawn-system/) - Pawn assignment and management
+* [Store System](https://store-system/) - Item purchasing and inventory
+
