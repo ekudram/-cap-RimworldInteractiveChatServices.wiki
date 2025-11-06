@@ -100,9 +100,9 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 
 Most commands follow these patterns:
 
-`!command [target] [options]`
-`!command [subcommand] [parameters]`
-`!command [item_name] [quantity] [quality]`
+* `!command [target] [options]`
+* `!command [subcommand] [parameters]`
+* `!command [item_name] [quantity] [quality]`
 
 ## Examples:
 
