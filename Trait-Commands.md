@@ -1,7 +1,5 @@
 # 🧬 Trait Commands
 
-![Trait System](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/images/trait-system.png)
-
 Trait commands allow viewers to customize their pawns by adding, removing, and managing personality traits. Traits affect pawn behavior, skills, and social interactions in meaningful ways.
 
 ---
