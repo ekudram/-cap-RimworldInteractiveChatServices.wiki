@@ -99,7 +99,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 ## 🔧 Command Syntax
 
 Most commands follow these patterns:
-```bash
+
 `!command [target] [options]`
 `!command [subcommand] [parameters]`
 `!command [item_name] [quantity] [quality]`
