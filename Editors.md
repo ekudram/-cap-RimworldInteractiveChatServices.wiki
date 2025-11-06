@@ -66,12 +66,18 @@ Balance game progression and quality systems
 
 ## 🎯 Quick Access
 
+### [From Menu Bar](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/Menu-Bar-Access) (Recommended)
+1. Load your RimWorld save game
+2. Look for the **RICS button** in the bottom-right menu bar
+3. Click the button and select any editor or tool from the menu
+
 ### From Game Events Tab
 1. Load your RimWorld save game
 2. Open Mod Settings → RICS → Game Events & Cooldowns
 3. Click any editor button in the "Event Management" section
 
 ### Direct Access
+- **Menu Bar**: Click RICS button in bottom-right corner
 - **Main Menu**: Mod Settings → RICS → [Specific Editor]
 - **In-Game**: Options → Mod Settings → RICS → [Specific Editor]
 
