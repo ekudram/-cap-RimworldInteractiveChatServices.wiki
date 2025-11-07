@@ -42,8 +42,6 @@ The `!lookup` command allows viewers to search across all available items, event
 ### 🌤️ Weather Search
 - **Precipitation** - Rain, snow, thunderstorms
 - **Atmospheric** - Fog, clear, overcast
-- **Extreme weather** - Heat waves, cold snaps, eclipses
-- **DLC weather** - Toxic fallout, volcanic winter (where available)
 
 ### 😊 Traits Search
 - **Personality** - Kind, abrasive, psychopath
@@ -96,17 +94,6 @@ The `!lookup` command allows viewers to search across all available items, event
 - **Before purchases** - Research options before spending coins
 - **Discovery tool** - Find hidden gems you didn't know existed
 - **Category exploration** - Learn what types of content are available
-
----
-## 🔗 Related Commands
-
-- **💰 !coins** - Check your balance before looking up options
-- **🛒 !buy** - Purchase items you discover through lookup
-- **🎭 !event** - Trigger events found through search
-- **🌤️ !weather** - Change to weather types you find
-- **📚 !raidinfo** - Get detailed raid information
-
-**Next**: Check your balance with 💰 [Coins Command](Coins-Command) before making purchases!
 
 ---
 ## ℹ️ Other Information Commands
