@@ -65,8 +65,6 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 🤗 `!reassure` - Comfort colonists
 - 🐾 `!nuzzle` - Affectionate interactions
 - 🐶 `!animalchat` - Talk with animals
-
-### 💍 [Advanced Social](Advanced-Social-Commands)
 - 💒 `!marry` - Marriage proposals
 - 🤝 `!buildrapport` - Build relationships
 - ✝️ `!convert` - Ideology conversion
