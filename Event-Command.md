@@ -80,29 +80,6 @@ The system automatically filters unsuitable events:
 - `cropblight` - 🌾 Crops become diseased
 
 ---
-## 🎪 How Event Processing Works
-
-### 🔄 Command Flow
-1. **📝 User Input** → `!event heatwave`
-2. **👤 Viewer Check** → Verify viewer exists and has coins
-3. **🔍 Event Lookup** → Find matching incident definition
-4. **✅ Validation** → Check cooldowns, affordability, availability
-5. **🎯 Trigger Attempt** → Try to execute on suitable player map
-6. **💰 Payment** → Deduct coins and award karma
-7. **📢 Result Message** → Success/failure feedback to chat
-
-### 🗺️ Map Selection Logic
-```csharp
-// Tries all player home maps randomly
-foreach (var map in playerMaps.Shuffled())
-{
-    if (worker.CanFireNow(parms) && !worker.FiredTooRecently(map))
-    {
-        // Trigger on first suitable map found
-    }
-}
-```
-
 ### ⏰ Cooldown System
 **Global limits per stream period:**
 - **😊 Good Events** - Configurable limit (default: 5)
