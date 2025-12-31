@@ -1,4 +1,3 @@
-```markdown
 # 🧬 Trait Commands
 
 Trait commands allow viewers to customize their pawns by adding, removing, and managing personality traits. Traits affect pawn behavior, skills, and social interactions in meaningful ways.
