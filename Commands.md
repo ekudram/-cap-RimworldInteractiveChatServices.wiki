@@ -43,10 +43,10 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 
 ### ℹ️ [Information Commands](Information-Commands)
 - 📦 `!purchaselist` - List available items for purchase
-- ℹ️ `!modinfo` - Shows karma and coin earning rates
-- ⚙️ `!modsettings` - Shows karma and coin earning rates
+- ℹ️ `!modinfo` - Shows Mod version and Github Location
+- ⚙️ `!modsettings` - Shows various mod settings.
 - 💰 `!wealth` - Shows Wealth of Colony
-- 🔬 `!research` - List Research
+- 🔬 `!research` - List Research of Colony or status of a specific research.
 - ❓ `!help` - Show how to use the mod
 - 📋 `!commands` - List all available commands
 - 🔎 `!lookup` - Search store items, game events, weather, or traits
