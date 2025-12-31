@@ -1,3 +1,4 @@
+```markdown
 # 🧬 Trait Commands
 
 Trait commands allow viewers to customize their pawns by adding, removing, and managing personality traits. Traits affect pawn behavior, skills, and social interactions in meaningful ways.
@@ -11,6 +12,7 @@ Trait commands allow viewers to customize their pawns by adding, removing, and m
 !trait Tough              # Look up trait information
 !addtrait Jogger          # Add trait to your pawn
 !removetrait Lazy         # Remove trait from pawn
+!replacetrait Greedy Kind # Replace one trait with another
 !traits                   # List all available traits
 ```
 
@@ -65,6 +67,7 @@ Trait commands allow viewers to customize their pawns by adding, removing, and m
 - ✅ Must have the trait on your pawn
 - ✅ Sufficient coins for removal cost
 - ✅ Trait is removable (some cannot be removed)
+- ❌ Trait is not forced (e.g., from genes)
 
 **Examples:**
 ```bash
@@ -73,10 +76,34 @@ Trait commands allow viewers to customize their pawns by adding, removing, and m
 !removetrait Abrasive
 ```
 
+### 🔄 `!replacetrait` - Replace One Trait with Another
+**Usage:** `!replacetrait <old_trait> <new_trait>`
+
+**Description:** Replace an existing trait with a new one in a single transaction.
+
+**Requirements:**
+- ✅ Must have the old trait on your pawn
+- ✅ Sufficient coins for both removal and add costs
+- ✅ New trait doesn't conflict with existing traits
+- ❌ Old trait is not forced (e.g., from genes)
+
+**Examples:**
+```bash
+!replacetrait Greedy Kind          # Replace Greedy with Kind
+!replacetrait "Chemical Interest" Sanguine  # Multi-word traits
+!replacetrait Lazy Industrious     # Replace negative with positive
+!replacetrait SlowLearner FastLearner # Upgrade trait
+```
+
+**Response Example:**
+```
+✅ Replaced trait 'Greedy' with 'Kind' on PawnName for 2000 coins!
+```
+
 ### 📜 `!traits` - List Available Traits
 **Usage:** `!traits`
 
-Shows all traits available for purchase, organized by mod source with prices and descriptions.
+Shows all traits available for purchase, organized by mod source.
 
 ---
 
@@ -87,11 +114,12 @@ Shows all traits available for purchase, organized by mod source with prices and
 |--------|-------------------|--------|
 | **Add Trait** | 1,000 - 3,000 coins | Positive traits cost more |
 | **Remove Trait** | 500 - 1,500 coins | Usually half of add cost |
+| **Replace Trait** | Combined cost | Add + Remove costs together |
 
 ### Cost Factors:
 - 🏆 **Positive traits** cost more (Jogger, Tough, Fast Learner)
 - ⚠️ **Negative traits** cost less to remove (Lazy, Slowpoke)
-- 🎯 **Specialized traits** vary by effect (Psychic sensitivity, etc.)
+- 🎯 **Specialized traits** vary by effect
 
 ---
 
@@ -99,30 +127,31 @@ Shows all traits available for purchase, organized by mod source with prices and
 
 ### 🏃‍♂️ Movement & Work Traits
 ```bash
-!addtrait Jogger          # 🏃 +0.6 speed - Great for all pawns
-!addtrait Industrious     # ⚡ +35% work speed - Excellent workers
-!addtrait FastLearner     # 🧠 +100% global learning - Skill masters
+!addtrait Jogger          # 🏃 +0.6 speed
+!addtrait Industrious     # ⚡ +35% work speed
+!addtrait FastLearner     # 🧠 +100% global learning
 ```
 
 ### 💪 Combat & Survival Traits
 ```bash
-!addtrait Tough           # 🛡️ +50% pain threshold - Tanky pawns
-!addtrait Brawler         # 👊 Melee specialist - Good fighters
-!addtrait Sanguine        # 😊 Better mood - Less mental breaks
+!addtrait Tough           # 🛡️ +50% pain threshold
+!addtrait Brawler         # 👊 Melee specialist
+!addtrait Sanguine        # 😊 Better mood
 ```
 
 ### 🗣️ Social & Role Traits
 ```bash
-!addtrait Kind            # ❤️ Better social - Good traders/doctors
-!addtrait Psychic Deaf    # 🛡️ Psychic drone immunity - Useful in certain biomes
-!addtrait Night Owl       # 🌙 Better at night - Good for night shifts
+!addtrait Kind            # ❤️ Better social
+!addtrait Psychic Deaf    # 🛡️ Psychic immunity
+!addtrait Night Owl       # 🌙 Better at night
 ```
 
-### ⚠️ Traits to Avoid/Careful With
+### 🔄 Common Replacements:
 ```bash
-!addtrait Pyromaniac      # 🔥 Random fire starting - Dangerous!
-!addtrait Chemical Interest # 💊 Drug binges - High maintenance
-!addtrait Gourmand        # 🍖 Eating binges - Can be problematic
+# Upgrade negative to positive:
+!replacetrait Lazy Industrious
+!replacetrait Greedy Kind
+!replacetrait Slothful Jogger
 ```
 
 ---
@@ -131,50 +160,44 @@ Shows all traits available for purchase, organized by mod source with prices and
 
 ### Trait Limits:
 - **Default Maximum:** 4 traits per pawn
-- **Conflicts:** Some traits cannot coexist (e.g., Kind and Abrasive)
-- **Removal Restrictions:** Certain story traits cannot be removed
+- **Conflicts:** Some traits cannot coexist
+- **Forced Traits:** Traits from genes cannot be removed/replaced
+
+### Trait Parsing:
+- **Single-word traits:** `!replacetrait lazy industrious`
+- **Multi-word traits:** Use quotes or let system guess
+- **Automatic detection:** System tries all combinations
 
 ### Skill Effects:
-Traits automatically modify pawn skills when added/removed:
-- 📈 **Skill bonuses** (Fast Learner → +100% global learning)
-- 📉 **Skill penalties** (Slowpoke → -30% global learning)
-- 🎭 **Social impacts** (Kind → +20 social impact, Abrasive → -25)
-
-### Trait Sources:
-- **Vanilla RimWorld** - Core game traits
-- **Royalty DLC** - Psychic and noble traits
-- **Ideology DLC** - Role and belief traits
-- **Biotech DLC** - Xenotype and gene-related traits
-- **Modded Traits** - From supported mods
+Traits automatically modify pawn skills:
+- 📈 **Skill bonuses** (Fast Learner → +100% learning)
+- 📉 **Skill penalties** (Slowpoke → -30% learning)
+- 🎭 **Social impacts** (Kind → +20 social)
 
 ---
 
 ## ❓ Frequently Asked Questions
 
 ### ❓ "Why can't I add more traits?"
-**Answer:** Pawns have a maximum trait limit (default: 4). Use `!removetrait` to remove existing traits first.
-
-### ❓ "Why is this trait so expensive?"
-**Answer:** Powerful positive traits like Fast Learner or Industrious cost more due to their significant benefits.
+**Answer:** Pawns have a maximum trait limit (default: 4).
 
 ### ❓ "Can I remove any trait?"
-**Answer:** Most traits can be removed, but some story or background traits are permanent.
+**Answer:** Most can, but forced traits (from genes) cannot.
 
-### ❓ "Why won't this trait add to my pawn?"
-**Answer:** Check for:
-- ❌ Trait conflicts with existing traits
-- ❌ Insufficient coins
-- ❌ Maximum traits reached
-- ❌ Trait not available in current game
+### ❓ "Why won't this trait add?"
+**Answer:** Check for conflicts, coins, or max traits.
 
 ### ❓ "How do I know what a trait does?"
-**Answer:** Use `!trait <name>` to see detailed information including effects and costs.
+**Answer:** Use `!trait <name>` for details.
+
+### ❓ "Can I replace a trait from genes?"
+**Answer:** No, forced traits cannot be removed/replaced.
 
 ---
 
 ## 🎮 Advanced Usage
 
-### Trait Combinations for Roles:
+### Trait Combinations:
 ```bash
 # 🔫 Combat Specialist:
 !addtrait Tough
@@ -184,28 +207,24 @@ Traits automatically modify pawn skills when added/removed:
 # 🏭 Production Expert:
 !addtrait Industrious
 !addtrait FastLearner
-!addtrait NightOwl
-
-# 🗣️ Social/Trader:
-!addtrait Kind
-!addtrait FastLearner
-!addtrait Sanguine
 ```
 
-### Budget Trait Builds:
+### Replacement Strategies:
 ```bash
-# 💰 Low-cost effective build:
-!addtrait Sanguine        # Mood stability
-!addtrait Jogger          # Mobility
-!addtrait Kind            # Social utility
+# Early to late game:
+!replacetrait Slothful Jogger
+!replacetrait Greedy Kind
+!replacetrait SlowLearner FastLearner
 ```
 
 ---
 
 ## 🔗 Related Commands
 
-- 👤 [`!mypawn`](MyPawn-Command) - Check your pawn's current traits
-- 🛒 [`!buy`](Buy-Command) - Purchase items and equipment
-- 👤 [`!pawn`](Pawn-Command) - Get a new pawn with specific traits
+- 👤 [`!mypawn`](MyPawn-Command) - Check pawn's current traits
+- 🛒 [`!buy`](Buy-Command) - Purchase items
+- 👤 [`!pawn`](Pawn-Command) - Get new pawn
+- 🔎 [`!lookup`](Lookup-Command) - Search traits
 
-**Next**: [Economy Commands](Economy-Commands) → Learn about coins, karma, and purchasing power
+Return to [Commands](Commands)
+```
