@@ -5,3 +5,5 @@
 - ⚖️ `!setkarma` - Set karma for a viewer
 - 🔄 `!togglestore` - Toggle coin earning on/off
 - 🔧 `!fixallpawns` - Fix all pawns
+
+Return to [Commands](Commands)
