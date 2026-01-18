@@ -32,7 +32,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 🛡️ `!equip` - Equip an item to your pawn
 - 👕 `!wear` - Wear apparel on your pawn
 - 🎒 `!backpack` - Add item to your pawn's inventory
-- 🏥 `!surgery` - Purchase implants and queue surgery
+- 🏥 [!surgery](Surgery-Command) - Purchase implants and queue surgery
 
 ### 🌪️ [Event Commands](Event-Commands)
 - 🎭 `!event` - Trigger game events
