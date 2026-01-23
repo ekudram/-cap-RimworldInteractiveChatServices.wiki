@@ -9,7 +9,6 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 ### 👑 [Moderator Commands](Moderator-Commands)
 *`(Moderator/Admin permissions required)`*
 - 🪙 `!givecoins` - Give coins to a viewer
-- 🎁 `!giftcoins` - Gift coins from one viewer to another *(currently disabled)*
 - ⚖️ `!setkarma` - Set karma for a viewer
 - 🔄 `!togglestore` - Toggle coin earning on/off
 - 🔧 `!fixallpawns` - Fix all pawns
@@ -18,6 +17,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 💳 `!bal` - Check your coin balance
 - ❓ `!whatiskarma` - Explain what karma is
 - 🎁 `!openlootbox` - Open your daily loot box!
+- 🎁 `!giftcoins` - Gift coins from one viewer to another *(currently disabled)*
 
 ### 🧬 [Trait Commands](Trait-Commands)
 - 🔍 `!trait` - Look up trait information
@@ -52,7 +52,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 🔎 `!lookup` - Search store items, game events, weather, or traits
 
 ### 👥 [Pawn Management](Pawn-Management-Commands)
-- 👤 `!mypawn` - Show information about your pawn
+- 👤 [!mypawn](mypawn) - Show information about your pawn
 - 🚪 `!leave` - Release your assigned pawn
 - 💖 `!revivepawn` - Revives a pawn (selected, all, or viewers)
 - 🩹 `!healpawn` - Heals pawn injuries
