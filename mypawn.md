@@ -1,0 +1,266 @@
+# MyPawn Command
+
+The `!mypawn` command provides detailed information about your assigned pawn in the colony. This command has multiple subcommands that let you check different aspects of your pawn's status, from health conditions to skills, relationships, and equipment.
+
+---
+
+## Quick Start Examples 🚀
+
+**Basic Usage:**
+```
+!mypawn body           - Check your pawn's body type and health conditions
+!mypawn health         - View health capacity ratings (consciousness, sight, etc.)
+!mypawn implants       - List all implants and bionic replacements
+!mypawn gear           - Show equipped weapons, apparel, and inventory
+!mypawn kills          - Display kill count and combat statistics
+!mypawn needs          - Check hunger, rest, mood, and other needs
+!mypawn relations      - View family, friends, and rival relationships
+!mypawn skills         - See all skills with levels and passions
+!mypawn stats          - Display combat and work-related statistics
+!mypawn story          - Read childhood and adulthood backstories
+!mypawn traits         - List personality traits and their descriptions
+!mypawn work           - Check and manage work priorities
+```
+
+**Filter Health by Body Part:**
+```
+!mypawn body arm       - Show only injuries and conditions on arms
+!mypawn body head      - Focus on head/face injuries
+!mypawn body leg       - Check leg and foot conditions
+!mypawn body torso     - View chest and abdominal issues
+```
+
+**Check Specific Statistics:**
+```
+!mypawn stats movespeed shootingaccuracy
+!mypawn stats meleedps workspeed
+!mypawn stats socialimpact medicaltend
+```
+
+**Manage Work Priorities:**
+```
+!mypawn work doctor 1       - Set doctor work to highest priority
+!mypawn work cooking 2      - Set cooking to high priority
+!mypawn work firefight      - Check current firefighting priority
+```
+
+---
+
+## Command Syntax
+
+### Basic Format
+```
+!mypawn [subcommand] [optional arguments]
+```
+
+### Subcommands Overview
+
+| Subcommand | Description | Example |
+|------------|-------------|---------|
+| **body** | Body type and health conditions | `!mypawn body` |
+| **health** | Health capacity ratings | `!mypawn health` |
+| **implants** | Implants and bionic parts | `!mypawn implants` |
+| **gear** | Weapons, apparel, inventory | `!mypawn gear` |
+| **kills** | Combat statistics | `!mypawn kills` |
+| **needs** | Basic needs status | `!mypawn needs` |
+| **relations** | Social relationships | `!mypawn relations` |
+| **skills** | Skill levels and passions | `!mypawn skills` |
+| **stats** | Various statistics | `!mypawn stats` |
+| **story** | Backstory information | `!mypawn story` |
+| **traits** | Personality traits | `!mypawn traits` |
+| **work** | Work priorities | `!mypawn work` |
+
+---
+
+## Detailed Subcommand Information
+
+### Body (🧬 Body Type & Health)
+The body command shows your pawn's body type and detailed health conditions across all body parts.
+
+**Features:**
+- **Body Type**: Shows your pawn's current body type (Hulk, Thin, Fat, Female, Male, etc.)
+- **Health Conditions**: Lists all injuries, diseases, and other medical conditions
+- **Body Part Filtering**: Add a body part name to focus on specific areas
+- **Severity Indicators**: Emojis show condition severity (🆘 critical, 🩸 bleeding, 💀 lethal)
+- **Overall Status**: Summary of your pawn's overall health condition
+
+**Examples:**
+```
+!mypawn body
+!mypawn body arm
+!mypawn body head
+!mypawn body torso
+```
+
+### Health (❤️ Health Capacities)
+Displays core health capacity ratings that affect your pawn's functionality.
+
+**Monitors:**
+- **Consciousness** - Overall awareness and function
+- **Sight** - Vision quality
+- **Hearing** - Auditory perception
+- **Moving** - Mobility and movement
+- **Manipulation** - Hand and arm function
+- **Talking** - Speech ability
+- **Breathing** - Respiratory function
+- **Blood Systems** - Circulation and filtration
+- **Pain Level** - Current pain with emoji indicators
+
+### Implants (🔧 Implants & Bionics)
+Lists all cybernetic enhancements, bionic replacements, and implants.
+
+**Shows:**
+- Bionic limbs and organs
+- Archotech enhancements
+- Prosthetic replacements
+- Medical implants
+- Organized by body part location
+
+### Gear (🎒 Equipment)
+Comprehensive view of your pawn's equipment and inventory.
+
+**Includes:**
+- **Weapons**: Currently equipped weapons (supports Simple Sidearms mod)
+- **Apparel**: All worn clothing and armor with quality and condition
+- **Inventory**: Notable items like medicine, drugs, and food
+- **Armor Ratings**: Sharp, blunt, and heat protection percentages
+
+### Kills (💀 Combat Statistics)
+Track your pawn's combat achievements and performance.
+
+**Displays:**
+- **Total Kills**: Combined kill count
+- **Breakdown**: Human, animal, and mechanoid kills
+- **Damage Dealt**: Total combat damage inflicted
+- **Achievements**: Recognition for kill milestones
+
+### Needs (😊 Basic Needs)
+Monitor your pawn's essential requirements and mood.
+
+**Tracks:**
+- **Hunger**: Food requirements
+- **Rest**: Sleep and fatigue
+- **Joy**: Entertainment needs
+- **Mood**: Overall emotional state
+- **Comfort**: Physical comfort levels
+- **Beauty**: Aesthetic environment needs
+
+### Relations (💕 Social Relationships)
+View and understand your pawn's social network.
+
+**Shows:**
+- **Family**: Spouse, children, parents, siblings
+- **Friends**: Viewers with positive relationships
+- **Rivals**: Viewers with negative relationships
+- **Opinion Scores**: Numeric relationship values
+- **Specific Relations**: Check relationship with another viewer
+
+**Examples:**
+```
+!mypawn relations
+!mypawn relations [viewer-name]
+```
+
+### Skills (🎯 Abilities)
+Check your pawn's skill levels and learning passions.
+
+**Features:**
+- **All Skills**: Complete list of RimWorld skills
+- **Passion Indicators**: 🔥 for minor passion, 🔥🔥 for burning passion
+- **Level Descriptions**: Emoji indicators for skill proficiency
+- **Top Skills**: Highlight of highest-rated abilities
+
+### Stats (📊 Statistics)
+View various character statistics that affect gameplay.
+
+**Types:**
+- **Movement**: Move speed, carrying capacity
+- **Combat**: Shooting accuracy, melee DPS, dodge chance
+- **Work**: Work speed, medical tend quality, cooking speed
+- **Social**: Trade price improvement, social impact, negotiation ability
+
+**Examples:**
+```
+!mypawn stats                    # Show overview
+!mypawn stats movespeed          # Check specific stat
+!mypawn stats shootingaccuracy meleedps workspeed   # Multiple stats
+```
+
+### Story (👤 Background)
+Learn about your pawn's history and personal background.
+
+**Includes:**
+- **Age**: Biological and chronological age
+- **Childhood**: Early life backstory
+- **Adulthood**: Adult experiences and history
+- **Backstory Effects**: How past experiences affect current abilities
+
+### Traits (🎭 Personality)
+Review your pawn's personality traits and their effects.
+
+**Shows:**
+- **All Traits**: Complete list of personality traits
+- **Descriptions**: How each trait affects behavior and abilities
+- **Combination Effects**: How traits interact with each other
+
+### Work (💼 Job Priorities)
+Manage and check your pawn's work assignments.
+
+**Functions:**
+- **View Priorities**: See top 5 highest priority jobs
+- **Check Specific**: Look up priority for specific work type
+- **Set Priorities**: Change work priorities (1-4 scale)
+- **Work Types**: All standard RimWorld work types supported
+
+**Priority Scale:**
+- **1** 🔥 Highest - Pawn will do this work first
+- **2** 💪 High - Secondary priority
+- **3** 👍 Medium - Tertiary priority
+- **4** 👌 Low - Only when nothing else available
+- **0** ❌ Disabled - Won't do this work at all
+
+**Examples:**
+```
+!mypawn work                   # View current priorities
+!mypawn work doctor            # Check doctor priority
+!mypawn work doctor 1          # Set doctor to highest priority
+!mypawn work cooking 2 cleaning 1   # Set multiple priorities
+```
+
+---
+
+## Usage Tips and Best Practices
+
+### Health Monitoring
+- Use `!mypawn body` regularly to catch injuries before they become serious
+- Check `!mypawn health` after battles to assess functionality loss
+- Filter by body part when focusing on specific injuries
+
+### Equipment Management
+- Review `!mypawn gear` before missions to ensure proper equipment
+- Monitor armor ratings to understand combat protection levels
+- Check weapon loadouts with Simple Sidearms integration
+
+### Social Strategy
+- Use `!mypawn relations` to understand social dynamics
+- Positive relationships can lead to mood bonuses and social benefits
+- Negative relationships may cause social fights and mood penalties
+
+### Skill Development
+- Passions (🔥) indicate faster skill learning
+- Focus work assignments on passionate skills for faster progression
+- Use `!mypawn skills` to identify your pawn's natural talents
+
+### Work Optimization
+- Set critical jobs (doctor, firefighter) to priority 1
+- Balance work assignments to prevent burnout
+- Use `!mypawn work` to fine-tune your pawn's contribution to the colony
+
+---
+
+## Related Links
+- [Surgery Command](Surgery-Command) - Modify your pawn's body and implants
+- [Pawn Assignment](Pawn-Assignment) - How to get and manage your assigned pawn
+- [Viewer System](Viewer-System) - Understanding the viewer-pawn relationship system
+
+**Next**: [Surgery Command](Surgery-Command) - Learn how to modify your pawn's body with surgical procedures
