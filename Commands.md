@@ -10,8 +10,10 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 *`(Moderator/Admin permissions required)`*
 - 🪙 `!givecoins` - Give coins to a viewer
 - ⚖️ `!setkarma` - Set karma for a viewer
-- 🔄 `!togglestore` - Toggle coin earning on/off
+- 🔄 `!togglestore` - Toggle purchases on/off
 - 🔧 `!fixallpawns` - Fix all pawns
+- 🧹 `!cleanlootboxes` - Cleans up Lootboxes. Usage: `!cleanlootboxes [dry|dryrun, all, orphans]` (dry/dryrun returns count only; orphans fixes lootboxes with no viewer)
+- 🧼 `!cleanviewers` - Clean viewer database. Usage: `!cleanviewers [dry|noplat|all]` (noplat clears users with no platform ID; safe operation)
 
 ### 💰 [Economy Commands](Economy-Commands)
 - 💳 `!bal` - Check your coin balance
@@ -24,8 +26,10 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - ➕ `!addtrait` - Add a trait to your pawn
 - ➖ `!removetrait` - Remove a trait from your pawn
 - 🔄 `!replacetrait` - Replace one trait with another
+- 🛠️ `!settraits` - Add and replace traits in bulk. Usage: `!settraits [trait_name1] [trait_name2]...`
 
 ### 🛒 [Purchase Commands](Purchase-Commands)
+- 💲 `!pricecheck` - Get the exact price of an item
 - 🛍️ `!buy` - Purchase items or pawns from the store
 - 👤 [!pawn](Pawn-Purchase-Command) - Purchase a Pawn and join the Colony
 - ⚡ `!use` - Use an item immediately
@@ -43,10 +47,14 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 
 ### ℹ️ [Information Commands](Information-Commands)
 - 📦 `!purchaselist` - List available items for purchase
+- 🏴 `!factions` - Returns a list of the factions in current game
+- 👥 `!colonists` - Returns a list of the colonists in current game
+- 📦 `!storage` - Search for things in storage
+- 🔬 `!research` - List Research of Colony or status of a specific research
+- 📖 `!study` - List anomaly studies
 - ℹ️ `!modinfo` - Shows Mod version and Github Location
-- ⚙️ `!modsettings` - Shows various mod settings.
+- ⚙️ `!modsettings` - Shows various mod settings
 - 💰 `!wealth` - Shows Wealth of Colony
-- 🔬 `!research` - List Research of Colony or status of a specific research.
 - ❓ `!help` - Show how to use the mod
 - 📋 `!commands` - List all available commands
 - 🔎 `!lookup` - Search store items, game events, weather, or traits
@@ -81,29 +89,6 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 ### 🧪 [Test Commands](Test-Commands)
 - 👋 `!hello` - Simple test command
 - 🦙 `!CaptoLamia` - CaptoLamia's test command
-
----
-
-## 🚀 Quick Start Guide
-
-### For New Viewers:
-1. **Check your balance** → `!bal`
-2. **Get a pawn** → `!pawn` or `!joinqueue` for queue
-3. **Check pawn info** → `!mypawn`
-4. **Buy gear** → `!buy pistol` or `!wear jacket`
-5. **Interact** → `!chitchat` or `!flirt`
-
-### For Streamers:
-- **Manage economy** → Use moderator commands (`!givecoins`, `!setkarma`)
-- **Control store** → `!togglestore` to enable/disable coin earning
-- **Maintain pawns** → `!fixallpawns` for troubleshooting
-- **Queue management** → Monitor queue commands
-
-### Economy Basics:
-- 💰 **Coins** - Earned from chat activity, used for purchases
-- ⚖️ **Karma** - Affects coin rewards, gained from positive activity
-- 🛒 **Store** - Buy items, pawns, and services
-- 🎁 **Loot Boxes** - Daily rewards via `!openlootbox`
 
 ---
 
