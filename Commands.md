@@ -55,7 +55,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - ℹ️ `!modinfo` - Shows Mod version and Github Location
 - ⚙️ `!modsettings` - Shows various mod settings
 - 💰 `!wealth` - Shows Wealth of Colony
-- ❓ `!help` - Show how to use the mod
+- ❓ `!help` - Links to this page
 - 📋 `!commands` - List all available commands
 - 🔎 `!lookup` - Search store items, game events, weather, or traits
 
