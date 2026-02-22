@@ -57,7 +57,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 💰 `!wealth` - Shows Wealth of Colony
 - ❓ `!help` - Links to this page
 - 📋 `!commands` - List all available commands
-- 🔎 `!lookup` - Search store items, game events, weather, or traits
+- 🔎 [`!lookup`](lookup-Command) - Search store items, game events, weather, or traits
 
 ### 👥 [Pawn Management](Pawn-Management-Commands)
 - 👤 [!mypawn](mypawn) - Show information about your pawn
