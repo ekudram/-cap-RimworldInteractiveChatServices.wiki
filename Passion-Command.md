@@ -1,4 +1,4 @@
-# 🔥 !passion Command
+# 🔥 !passion Command (1.21 update)
 
 **Gamble coins to spark (or boost) passion** in your pawn's skills — giving faster learning and happy mood boosts! Viewers love risking coins for big skill upgrades. 🎲💥
 
