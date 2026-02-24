@@ -66,7 +66,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 🩹 `!healpawn` - Heals pawn injuries
 - 🎨 `!dye` - Dyes your clothing
 - 🎨 `!setfavoritecolor` - Sets your pawn's favorite color
-- ❤️ `!passion` - Place a wager to have chance to increase a passion
+- ❤️ [`!passion`](Passion-Command) - Place a wager to have chance to increase a passion
 
 ### 📊 [Queue Commands](Queue-Commands)
 - ➕ `!joinqueue` - Join the pawn queue
