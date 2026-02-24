@@ -56,9 +56,9 @@ You bet coins → RNG roll decides outcome:
 
 ---
 
-## ⚙️ Settings You Can Tweak (In-Game or Settings File)
+## ⚙️ Settings You Can Tweak (In-Game Command Editor)
 
-Go to **Mod Settings → Global Settings → Passion** (or edit the config file directly).
+Go to **RICS tab at bottom → Command Editor → Search for Passion**.
 
 **Easier to get passions (viewer-friendly, more wins)**:
 - Raise **BasePassionSuccessChance** (default 15% → try 25-35%)
