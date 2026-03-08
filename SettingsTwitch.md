@@ -22,6 +22,7 @@
 
 **Always use this page** (fastest & safest):  
 👉 https://twitchtokengenerator.com/
+
 👉 https://twitchtokengenerator.com/quick/Mf3oFsjose (quick link with all you will have to ask for the token at the bottom)
 
 ### Step-by-step on the generator page:
