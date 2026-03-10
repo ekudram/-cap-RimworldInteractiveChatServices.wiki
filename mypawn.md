@@ -173,10 +173,10 @@ Check your pawn's skill levels, passions, and availability.
 - 🚫 = Skill is disabled (backstory / Biotech gene / ideology role)
 
 **Examples:**
-!mypawn skills                    # Full list
-``````!mypawn skills shooting           # Detailed Shooting skill``````
-``````!mypawn skills intellectual       # Intellectual details``````
-``````!mypawn skills construction``````
+* `!mypawn skills                    # Full list`
+* `!mypawn skills shooting           # Detailed Shooting skill`
+* `!mypawn skills intellectual       # Intellectual details`
+* `!mypawn skills construction`
 
 ### Stats (📊 Statistics)
 View various character statistics that affect gameplay.
