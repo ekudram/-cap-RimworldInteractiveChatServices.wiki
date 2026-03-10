@@ -162,13 +162,21 @@ View and understand your pawn's social network.
 ```
 
 ### Skills (🎯 Abilities)
-Check your pawn's skill levels and learning passions.
+Check your pawn's skill levels, passions, and availability.
 
-**Features:**
-- **All Skills**: Complete list of RimWorld skills
-- **Passion Indicators**: 🔥 for minor passion, 🔥🔥 for burning passion
-- **Level Descriptions**: Emoji indicators for skill proficiency
-- **Top Skills**: Highlight of highest-rated abilities
+**Two Modes:**
+- `!mypawn skills` — Compact list of **all** skills (🚫 = disabled)
+- `!mypawn skills <skill>` — Detailed view of one skill (level + XP progress)
+
+**Indicators:**
+- 🔥 / 🔥🔥 = Passion level
+- 🚫 = Skill is disabled (backstory / Biotech gene / ideology role)
+
+**Examples:**
+!mypawn skills                    # Full list
+``````!mypawn skills shooting           # Detailed Shooting skill``````
+``````!mypawn skills intellectual       # Intellectual details``````
+``````!mypawn skills construction``````
 
 ### Stats (📊 Statistics)
 View various character statistics that affect gameplay.
@@ -201,6 +209,7 @@ Review your pawn's personality traits and their effects.
 **Shows:**
 - **All Traits**: Complete list of personality traits
 - **Descriptions**: How each trait affects behavior and abilities
+- **Gene-Locked Traits**: 🔒 indicates traits locked by genes (Biotech DLC only)
 - **Combination Effects**: How traits interact with each other
 
 ### Work (💼 Job Priorities)
