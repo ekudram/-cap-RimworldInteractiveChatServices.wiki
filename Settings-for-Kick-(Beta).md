@@ -1,5 +1,9 @@
 # How to Setup Kick.com for RICS (Rimworld Interactive Chat Services)
 
+**NOTE:  Kick support is still in Beta**
+Please post and Issue or report issues to the Discord for Feedback
+[Discord](https://discord.gg/ts3AeGdx)
+
 **Important: 2-Factor Authentication (2FA) is REQUIRED**  
 Kick.com only allows developer apps if your account has 2FA enabled.  
 If you haven't enabled it yet, you will not be able to create the app.
