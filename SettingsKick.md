@@ -1,6 +1,6 @@
 # How to Setup Kick.com for RICS (Rimworld Interactive Chat Services)
 
-NOTE:  Kick.com support is in Beta
+NOTE:  Kick.com support is in Beta.
 Please create an issue and or post on [Discord](https://discord.gg/ts3AeGdx)
 
 **Important: 2-Factor Authentication (2FA) is REQUIRED**  
