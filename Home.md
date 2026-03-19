@@ -22,14 +22,14 @@ Configure RICS to match your streaming needs:
 ### 2. [Editors](Editors)
 In-game editor windows for fine-tuning your interactive experience:
 - **[Store Editor](Store-Editor)** - Manage purchasable items
-- **Traits Editor** - Customize available traits
-- **Weather Editor** - Control weather events
-- **Events Editor** - Manage game events
-- **Viewer Management** - Handle viewer data and permissions
-- **Command Editor** - Customize chat commands
-- **Pawn Races** - Configure pawn types and Xenotypes (DLC)
-- **Pawn Queue Management** - Manage viewer pawn assignments
-- **Quality and Research Settings** - Balance game progression
+- **[Traits Editor](Traits-Editor)** - Customize available traits
+- **[Weather Editor](Weather-Editor)** - Control weather events
+- **[Events Editor](Events-Editor)** - Manage game events
+- **[Viewer Management](Viewer-Management)** - Handle viewer data and permissions
+- **[Command Editor](Command-Editor)** - Customize chat commands
+- **[Pawn Races](Pawn-Races)** - Configure pawn types and Xenotypes (DLC)
+- **[Pawn Queue Management](Pawn-Queue-Management)** - Manage viewer pawn assignments
+- **[Quality and Research Settings](Quality-and-Research-Settings)** - Balance game progression
 
 ### 3. [Commands](Commands)
 Complete list of chat commands organized by category.
