@@ -1,6 +1,6 @@
 # 🎮 Pawn Queue Management
 
-![Pawn Queue Management Dialog](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/images/pawn-queue-management.png)
+![Pawn Queue Management Dialog](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/pawn-queue-management.png)
 
 The Pawn Queue Management dialog provides streamers with a comprehensive interface to manage viewer pawn assignments from the waiting queue. This powerful tool allows you to efficiently assign available colonists to viewers who have joined the queue using the `!joinqueue` command.
 
