@@ -1,6 +1,6 @@
 # Quality & Research Settings
 
-![Quality & Research Settings Dialog](http://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/QualityResearchSettings.png)
+![Quality & Research Settings Dialog](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/QualityResearchSettings.png?raw=true)
 
 The **Quality & Research Settings** window lets you control exactly which quality levels of items viewers can purchase through chat commands, how much those qualities cost, and whether research is required before items become available.
 
