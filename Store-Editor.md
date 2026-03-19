@@ -1,186 +1,149 @@
 # Store Editor
-
 ![Store Editor](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/StoreEditor.png?raw=true)
 
-The Store Editor allows you to manage all items that viewers can purchase in your RimWorld game. Configure prices, availability, and purchase limits for weapons, apparel, resources, and more.
+The **Store Editor** is the complete interface for managing every item viewers can purchase. Configure prices, enable/disable items, set purchase limits, control item types (Usable/Wearable/Equippable), and apply quality/research rules across base game + all active mods.
 
-**⚠️ Requires**: A loaded game save
+**⚠️ Requires**: A loaded game save (to scan all `ThingDef`s from active mods/DLCs)
 
 ---
-
 ## 🎯 Access Methods
-
 ### Quick Access
-1. **Menu Bar**: Click RICS button → "Store Editor"
-2. **Game Events Tab**: Mod Settings → RICS → Game Events & Cooldowns → "Store Editor" button
+1. **Menu Bar**: Click **RICS** button → **"Store Editor"**
+2. **Mod Settings**: RICS Settings → Game Events & Cooldowns → **"Store Editor"** button
 
 ---
-
 ## 🏪 Store Editor Interface
 
+### 🔄 View Modes (Final Form)
+- **Category View** (default): Logical item groups
+- **Mod Source View**: Group by originating mod (perfect for large modlists)
+- **Switch views**: Click the left panel header ("Categories" / "Mod Sources")
+
 ### 🔍 Search & Filter Section
-- **Search Bar**: Filter items by name, category, or mod source
-- **Sort Buttons**: Organize by Name, Price, or Category (click to toggle ascending/descending)
-- **Category Sidebar**: Browse items by type (Weapons, Apparel, Resources, etc.)
+- **Search Bar** (with icon): Real-time filter by name, label, category, or mod source
+- **Sort Buttons**:
+  - Name
+  - Price
+  - **Dynamic toggle** (Category ↔ Mod Source) — click to switch mode + direction (↑/↓)
 
 ### ⚙️ Bulk Actions Toolbar
-- **Reset All**: Restore all items to default prices
-- **Enable →**: Bulk enable items (all, by category, or by type)
-- **Disable →**: Bulk disable items (all, by category, or by type)
-- **Quality/Research**: Open quality and research restrictions
+- **Reset All**: Restore **every** item to `ThingDef.BaseMarketValue` (min 1)
+- **Enable →** / **Disable →** dropdowns:
+  - All items
+  - Current category / current mod source
+  - **Type-specific**: Usable, Wearable, or Equippable (within current filter)
+- **Quality & Research**: Opens global quality multipliers + research gating
+- **Gear / Help icons** (top-right): Event settings + editor help
 
-### 📦 Item Management Grid
-Each item row displays:
-- **Icon**: Item preview with info card button
-- **Item Info**: Name, category, and mod source
-- **Enabled**: Toggle item availability in store
-- **Type**: Usable/Wearable/Equippable classification
-- **Price**: Set custom price with reset option
-- **Quantity**: Set purchase limits and stack controls
+### 📦 Item Grid
+Each row shows:
+- **Icon** — click for full `DefInfoWindow` (stats, mod data, store config)
+- Name, Category, Mod Source
+- **Enabled** toggle
+- **Type Flags**: Usable / Wearable / Equippable (per-item checkboxes)
+- **Price** field (editable) + individual reset
+- **Quantity Limit** controls (toggle + value 1–9999)
+
+**Bulk Quantity Controls** (appear above item list when filtered):
+- Toggle limits on/off for **all visible** items
+- Quick presets: 1 Stack / 3 Stacks / 5 Stacks
 
 ---
-
 ## 🛒 Item Configuration
 
-### Item Availability
-- **Enabled Checkbox**: Make item available for purchase
-- **Bulk Operations**: Enable/disable entire categories or item types
-
-### Item Types
-- **Usable**: Consumables like food, medicine, drugs
-- **Wearable**: Apparel and armor
-- **Equippable**: Weapons and tools
+### Availability & Types
+- **Enabled**: Controls viewer store visibility
+- **Type Flags** (Usable / Wearable / Equippable):
+  - Auto-detected from `ThingDef`
+  - Manual override per item
+  - Bulk toggleable in Enable/Disable menus (category or mod source scoped)
 
 ### Pricing System
-- **Base Price**: Custom price for viewers (default: 1.67x market value)
-- **Reset Button**: Restore to default calculated price
-- **Auto-save**: Changes save immediately
+- Edit any price directly — **auto-saves instantly** to JSON
+- Reset individual or bulk (toolbar + per-category/per-mod options)
 
 ### Quantity Limits
-- **Enable Limits**: Restrict how many can be purchased
-- **Stack Presets**: Quick set to 1, 3, or 5 stacks
-- **Manual Input**: Custom quantity limit (1-9999)
-- **Bulk Controls**: Set limits for all visible items
+- Per-item max purchase amount (respects `stackLimit`)
+- **Bulk apply** to currently visible/filtered items only
+- Prevents economy-breaking spam purchases
 
 ---
+## 📊 Bulk Operations (Final Enhanced System)
 
-## 📊 Bulk Operations
+**Enable/Disable menus** now support full scoping:
+- All items
+- Selected category
+- Selected mod source
+- Type-specific within the current view
 
-### Enable/Disable Items
-**Enable → Menu Options:**
-- Enable All Items
-- Enable by Category (Weapons, Apparel, Resources, etc.)
-- Enable by Type (All Weapons, All Apparel, All Usable Items)
+**Price Reset Options**:
+- Reset All (toolbar)
+- Reset Current Category
+- Reset Current Mod Source
 
-**Disable → Menu Options:**
-- Disable All Items  
-- Disable by Category
-- Disable by Type
-
-### Quantity Management
-**Bulk Quantity Controls** (appear when items are visible):
-- **Toggle All**: Enable/disable limits for all visible items
-- **Stack Presets**: Set all to 1x, 3x, or 5x stack limits
-- **Applies to**: Only currently filtered/visible items
-
-### Price Management
-- **Reset All Prices**: Restore all items to default pricing formula
-- **Individual Reset**: Per-item reset to calculated default
+**Quantity Bulk** (visible items only):
+- Enable/disable limits
+- 1/3/5 stack presets
 
 ---
+## 🗂️ View Modes
 
-## 🗂️ Category System
+### Category View
+- "All", Apparel, Weapons, Food, Medicine, Resources, Buildings, Children's Apparel, Uncategorized, etc.
+- Shows `(item count)`
+- Bulk operations scoped to selected category
 
-### Available Categories
-- **All**: Complete item list
-- **Apparel**: Clothing and armor
-- **Children's Apparel**: Child-sized clothing
-- **Weapons**: Melee and ranged weapons
-- **Resources**: Raw materials and components
-- **Food**: Meals and ingredients
-- **Medicine**: Medical supplies and drugs
-- **Buildings**: Structures and furniture
-- **And more...**: Automatically categorized by mod
-
-### Category Features
-- **Item Counts**: Shows enabled/total items per category
-- **Quick Filtering**: Click any category to filter items
-- **Bulk Operations**: Enable/disable entire categories
+### Mod Source View
+- Lists every active mod + RimWorld core
+- **Critical for large modpacks** — bulk enable/disable/reset entire mods at once
 
 ---
-
 ## 🔧 Advanced Features
 
 ### Def Information Window
-- **Access**: Click any item icon
-- **Shows**: Detailed technical information about the item
-- **Includes**: Base game stats, mod data, store configuration
+Click any item icon → detailed technical viewer (BaseMarketValue, stackLimit, mod origin, etc.)
 
-### Quality & Research Settings
-- **Access**: "Quality/Research" button in toolbar
-- **Configure**: Item quality restrictions and research requirements
-- **Control**: Game progression and tech gating
+### Quality & Research Integration
+Separate dialog (toolbar button) controlling quality tiers (Awful → Legendary) and research requirements.
 
-### Search Functionality
-- **Search Fields**: Name, category, mod source
-- **Real-time Filtering**: Updates as you type
-- **Case Insensitive**: No need for exact capitalization
+### Auto-Save Behavior
+- **Real-time**: Every change (price, type flag, quantity, enabled) writes to JSON immediately
+- **Bulk actions**: Save after completion
+- **On Close**: Final safety save in `PostClose()`
 
 ---
-
 ## 💡 Best Practices
 
-### For New Streams
-1. Start with basic categories enabled (Apparel, Weapons, Food)
-2. Use default prices initially
-3. Enable quantity limits for balance
-4. Gradually expand as economy stabilizes
+### New Stream Setup
+1. Load a save
+2. Switch to **Mod Source View** → enable desired mods
+3. Switch to **Category View** → enable core groups
+4. Set quantity limits on powerful items
+5. Use default prices first, then fine-tune
 
-### For Balanced Economy
-- Set quantity limits on powerful items
-- Price rare/resources appropriately
-- Disable game-breaking items
-- Use categories to theme your store
+### Economy Balance
+- Quantity-limit legendaries & high-value weapons
+- Disable cheaty/broken items per mod source
+- Use type bulk toggles for quick weapon vs apparel setup
 
-### For Performance
-- Disable unused mod items to reduce clutter
-- Use categories to navigate large item lists
-- Search instead of scrolling for specific items
-
-### Bulk Management Tips
-- Use category filtering before bulk operations
-- Reset prices periodically for balance
-- Enable quantity limits for all new items
-- Test purchases after major changes
+### Performance Tips
+- Disable items from unused mods
+- Search + view filtering for 1000+ item lists
+- Reset prices after adding new mods
 
 ---
-
 ## ⚠️ Important Notes
 
-### Auto-Save System
-- **Price Changes**: Save immediately
-- **Bulk Operations**: Save after completion  
-- **Window Close**: Final save on close
-- **Manual Save**: Not required - automatic
-
-### Game Requirements
-- **Must have**: Loaded game save
-- **Mod Items**: Only shows items from active mods
-- **DLC Items**: Respects DLC ownership
-
-### Technical Limits
-- **Price Range**: 0 - 1,000,000 coins
-- **Quantity Limits**: 1 - 9,999 items
-- **Performance**: Large item lists may load slowly
+- **Must have loaded save** — editor only sees active `ThingDef`s
+- Null categories auto-handled as "Uncategorized"
+- All changes persist via `StoreInventory.SaveStoreToJson()`
+- Price range: 1 – 1,000,000 | Quantity: 1 – 9,999
 
 ---
+## 🔄 Related Pages
+- **[Economy Settings](SettingsEconomy)**: Coin rewards, starting balance, currency name
+- **[Quality & Research Settings](Quality-Research-Settings)**: Quality multipliers & research gating
+- **[Commands](Commands)**: `!buy`, `#buy`, store status commands
+- **[Traits Editor](Traits-Editor)**: Pawn trait purchases
 
-## 🔄 Related Tools
-
-- **[Economy Settings](SettingsEconomy)**: Configure coin rewards and pricing multipliers
-- **[Quality & Research Settings](Quality-Research-Settings)**: Set item restrictions and tech requirements
-- **[Commands](Commands)**: View store-related chat commands
-
----
-
-**Next**: [Traits Editor](Traits-Editor) - Configure available traits for viewer pawns
+**Next**: [Traits Editor](Traits-Editor)
