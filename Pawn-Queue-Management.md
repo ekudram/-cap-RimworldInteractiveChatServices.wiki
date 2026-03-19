@@ -21,7 +21,6 @@ The Pawn Queue Management window serves as the central hub for handling viewer p
 ## 🎨 Interface Layout
 
 ### 🏷️ Header Section
-![Queue Header](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/images/pawn-queue-header.png)
 
 **Header Components:**
 - **📈 Queue Status** - Shows current number of viewers waiting
@@ -31,7 +30,6 @@ The Pawn Queue Management window serves as the central hub for handling viewer p
 - **🗑️ Clear Queue** - Remove all viewers from queue (with confirmation)
 
 ### 👥 Available Pawns Panel
-![Pawns Panel](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/images/pawn-queue-pawns.png)
 
 **Displays all unassigned player colonists with:**
 - 🖼️ Small portrait with visual status
@@ -40,7 +38,6 @@ The Pawn Queue Management window serves as the central hub for handling viewer p
 - 🎯 Click to select for assignment
 
 ### 📊 Queue Details Panel
-![Queue Details](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/images/pawn-queue-details.png)
 
 **When pawn is selected, shows:**
 - 🖼️ **Large Portrait** - Detailed pawn visual
@@ -50,7 +47,6 @@ The Pawn Queue Management window serves as the central hub for handling viewer p
 - ✅ **Assign Button** - Send pawn offer to specified viewer
 
 ### 📋 Queue List Section
-![Queue List](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/images/pawn-queue-list.png)
 
 **Displays current viewer queue:**
 - #️⃣ **Position Numbers** - Queue order (1, 2, 3, etc.)
@@ -136,4 +132,5 @@ When you send a pawn offer:
 * ⚙️ [Global Settings](https://global-settings/) - Configure pawn offer timeouts
 * 💬 [Chat Commands](https://chat-commands/) - Viewer !joinqueue command details
 * 🏪 [Store Editor](https://store-editor/) - Set up pawn assignment costs
+
 
