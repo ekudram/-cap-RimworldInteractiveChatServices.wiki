@@ -1,6 +1,7 @@
 # [Cap] Rimworld Interactive Chat Services (RICS) Wiki
 
-![RICS Logo](https://via.placeholder.com/150x150?text=RICS)
+![RICS Logo](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/ModIcon.jpg
+?text=RICS)
 
 ## Introduction
 Welcome to the official wiki for **Rimworld Interactive Chat Services (RICS)**, a comprehensive mod that allows Twitch and YouTube viewers to interact with your RimWorld game in real-time. With RICS, your chat can purchase items, trigger events, manage pawns, and much more, creating an engaging interactive streaming experience.
