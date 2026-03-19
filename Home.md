@@ -21,7 +21,7 @@ Configure RICS to match your streaming needs:
 
 ### 2. [Editors](Editors)
 In-game editor windows for fine-tuning your interactive experience:
-- **Store Editor** - Manage purchasable items
+- **[Store Editor](Store-Editor)** - Manage purchasable items
 - **Traits Editor** - Customize available traits
 - **Weather Editor** - Control weather events
 - **Events Editor** - Manage game events
