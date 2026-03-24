@@ -67,6 +67,8 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 🎨 `!dye` - Dyes your clothing
 - 🎨 `!setfavoritecolor` - Sets your pawn's favorite color
 - ❤️ [`!passion`](Passion-Command) - Place a wager to have chance to increase a passion
+- 🎒 [`!shufflechildhood`](shufflecheldhood) - Randomly replace your pawn’s childhood backstory** for coins 🎲🧠
+- 🎒 [`!shuffleadulthood`](shuffleadulthood) - Randomly replace your pawn’s childhood backstory** for coins 🎲🧠
 
 ### 📊 [Queue Commands](Queue-Commands)
 - ➕ `!joinqueue` - Join the pawn queue
