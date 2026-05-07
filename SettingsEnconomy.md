@@ -59,7 +59,7 @@ Every **X minutes** (based on your **Decay Interval** setting), the mod checks a
 |---------------------------|------------------------------------------------------------|----------------------|
 | **Decay Rate**            | Percentage of current karma lost each interval             | `0.05` (5%)         |
 | **Decay Interval**        | How often decay is checked (in real minutes)               | `30`                |
-| **Minimum Decay Amount**  | Smallest amount anyone can lose per decay tick             | `5`                 |
+| **Minimum Decay Amount**  | Smallest amount anyone can lose per decay tick             | `0`                 |
 
 ### Important Notes for Streamers
 
