@@ -107,8 +107,8 @@ These settings control how much karma viewers gain or lose when they interact wi
 |--------------------------------|-----------------------------------------------------------|-----------------|
 | **Karma per Store Item**       | How much karma viewers gain when buying from the store    | `0.35`          |
 | **Karma Loss per Bad Event**   | Karma lost when a bad event is triggered                  | `12`            |
-| **Karma Gain per Good Event**  | Karma gained when a good event is triggered               | `0.5`           |
-| **Karma Gain per Neutral Event** | Karma gained for neutral events                         | `0.2`           |
+| **Karma Gain per Good Event**  | Karma gained when a good event is triggered               | `5`           |
+| **Karma Gain per Neutral Event** | Karma gained for neutral events                         | `1`           |
 | **Karma Loss per Doom Event**  | Heavy karma loss for doom-level events                    | `25`            |
 
 **Streamer Notes:**
