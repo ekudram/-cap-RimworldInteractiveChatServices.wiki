@@ -146,14 +146,17 @@ This is very useful when you're experimenting. It instantly resets all karma val
 
 ## ✅ Quick Recommendations for Streamers
 
-| Goal                              | Suggested Settings                     |
-|-----------------------------------|----------------------------------------|
-| **Slow & chill economy**          | Lower Base Coin Reward + slower decay  |
-| **Fast & exciting economy**       | Higher rewards + faster decay          |
-| **Punish bad behavior more**      | Increase Bad/Doom karma loss           |
-| **Reward good behavior**          | Increase Good event karma gain         |
-| **Prevent max karma forever**     | Keep Decay Rate at 0.25 or higher      |
-| **Let one viewer go crazy**       | Raise Maximum Karma to 500–1000        |
+| Goal                                    | Suggested Settings                                      |
+|-----------------------------------------|---------------------------------------------------------|
+| **Slow & chill economy**                | Lower Base Coin Reward + Decay Rate `0.03`–`0.05`      |
+| **Balanced / Default experience**       | Use current defaults (Decay Rate `0.05`, Interval `30`) |
+| **Fast & exciting economy**             | Higher Base Coin Reward + Decay Rate `0.08`–`0.10`     |
+| **Punish bad behavior more**            | Increase **Karma Loss per Bad Event** and **Doom Event** |
+| **Reward good behavior**                | Increase **Karma Gain per Good Event**                 |
+| **Prevent max karma forever**           | Keep **Decay Rate** at `0.05` or higher + Interval `20`–`30` |
+| **Let one viewer go crazy**             | Raise **Maximum Karma** to `500`–`1000`                |
+| **Very light / almost no decay**        | Set **Decay Rate** to `0.02` or lower                  |
+
 
 ---
 
