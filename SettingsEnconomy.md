@@ -82,8 +82,6 @@ Every **X minutes** (based on your **Decay Interval** setting), the mod checks a
 
 ---
 
----
-
 ## 🛒 Karma from Store & Events
 
 These settings control how much karma viewers gain or lose when they interact with your stream.
@@ -189,4 +187,4 @@ This is very useful when you're experimenting. It instantly resets all karma val
 ---
 
 **Need help?**  
-Just ask in the Discord or open an issue on GitHub. We're happy to help you tune your economy!
+Just ask in the [Discord](https://discord.gg/jMtkjyfK) or open an issue on GitHub. We're happy to help you tune your economy!
