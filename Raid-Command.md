@@ -14,7 +14,6 @@ The `!raid` command allows viewers to trigger hostile raids against the colony, 
 - `!raid standard` - ⚔️ Standard enemy raid with default wager
 - `!raid mech 2000` - 🤖 Mechanoid raid for 2,000¢
 - `!raid drop smart` - 🪂 Drop pod raid with smart tactics
-- `!raid manhunter` - 🐺 Manhunter animal pack
 
 **Advanced Examples:**
 - `!raid mechcluster siege 5000` - 🏗️ Mech cluster siege for 5,000¢
@@ -35,10 +34,6 @@ The `!raid` command allows viewers to trigger hostile raids against the colony, 
 - **`dropchaos`** - 🎲 Random drop locations (unpredictable)
 - **`dropgroups`** - 👥 Group drops (easiest)
 
-### 🐾 Biological Threats
-- **`manhunter`** - 🐺 Enraged animal pack
-- **`infestation`** - 🕷️ Insectoid hive infestation
-
 ### 🌊 Special DLC Raids
 - **`water`/`wateredge`** - 🌊 Emerge from water (requires Biotech DLC)
 
@@ -58,8 +53,6 @@ The `!raid` command allows viewers to trigger hostile raids against the colony, 
 - **`siege`** - 🏗️ Set up siege camp
 
 ### ⚠️ Strategy Limitations
-- **Infestations** 🕷️ - No strategy (insects use own behavior)
-- **Manhunter packs** 🐺 - No strategy (animals use own AI)
 - **Mech clusters** 🏗️ - Limited strategy options
 - **Drop pod raids** 🪂 - Some strategies incompatible
 
