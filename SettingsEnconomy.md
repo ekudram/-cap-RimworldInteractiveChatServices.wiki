@@ -22,7 +22,7 @@ These settings control how viewers earn coins while watching.
 
 ## ✨ Karma System
 
-Karma is a hidden score that affects how much viewers earn from coins and how "good" or "bad" their actions feel.
+Karma is a score that affects how much viewers earn from coins and how "good" or "bad" their actions feel.
 
 | Setting             | What it does                                      | Recommended |
 |---------------------|---------------------------------------------------|-------------|
