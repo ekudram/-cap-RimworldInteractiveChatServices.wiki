@@ -20,6 +20,7 @@ The `!mypawn` command provides detailed information about your assigned pawn in 
 !mypawn story          - Read childhood and adulthood backstories
 !mypawn traits         - List personality traits and their descriptions
 !mypawn work           - Check and manage work priorities
+!mypawn weapon         - Weapon details
 ```
 
 **Filter Health by Body Part:**
@@ -53,22 +54,54 @@ The `!mypawn` command provides detailed information about your assigned pawn in 
 !mypawn [subcommand] [optional arguments]
 ```
 
-### Subcommands Overview
 
-| Subcommand | Description | Example |
-|------------|-------------|---------|
-| **body** | Body type and health conditions | `!mypawn body` |
-| **health** | Health capacity ratings | `!mypawn health` |
-| **implants** | Implants and bionic parts | `!mypawn implants` |
-| **gear** | Weapons, apparel, inventory | `!mypawn gear` |
-| **kills** | Combat statistics | `!mypawn kills` |
-| **needs** | Basic needs status | `!mypawn needs` |
-| **relations** | Social relationships | `!mypawn relations` |
-| **skills** | Skill levels and passions | `!mypawn skills` |
-| **stats** | Various statistics | `!mypawn stats` |
-| **story** | Backstory information | `!mypawn story` |
-| **traits** | Personality traits | `!mypawn traits` |
-| **work** | Work priorities | `!mypawn work` |
+---
+
+## Subcommand Overview
+
+| Subcommand       | What it shows                                      | Example                     |
+|------------------|----------------------------------------------------|-----------------------------|
+| `body`           | Body type + all health conditions                  | `!mypawn body`              |
+| `health`         | Health capacities (consciousness, sight, etc.)     | `!mypawn health`            |
+| `implants`       | All bionic implants & prosthetics                 | `!mypawn implants`          |
+| `gear`           | Weapons, apparel, armor ratings, inventory         | `!mypawn gear`              |
+| `weapon`         | Detailed info on currently equipped weapon         | `!mypawn weapon`            |
+| `kills`          | Kill count + combat stats                          | `!mypawn kills`             |
+| `needs`          | Hunger, rest, joy, mood, etc.                      | `!mypawn needs`             |
+| **`relations`**  | **Family, friends, rivals + romance compatibility** | `!mypawn relations`         |
+| `skills`         | All skills (with passions & XP)                    | `!mypawn skills`            |
+| `stats`          | Combat & work stats                                | `!mypawn stats`             |
+| `story`          | Age + childhood/adulthood backstories              | `!mypawn story`             |
+| `traits`         | All personality traits                             | `!mypawn traits`            |
+| `work`           | Current work priorities (view & change)            | `!mypawn work`              |
+| `job` / `action` | What your pawn is currently doing                  | `!mypawn job`               |
+| `psycasts`       | All psycasts (Royalty DLC)                         | `!mypawn psycasts`          |
+
+**Tip:** Click the subcommand names above to jump directly to their section.
+
+---
+
+## Name Display Rule (Important)
+
+- **Viewer pawns** → Always show the **Nick** (your Twitch/YouTube username)
+- **Non-viewer pawns** (family, colonists, etc.) → Show **First + Last** name when Nick is blank
+
+This matches how the Colonist Bar works in-game.
+
+---
+
+## Detailed Subcommand Reference
+
+### Relations (`💕 relations`)
+
+**Shows:**
+- Gender emoji next to every pawn name (`♂` `♀` `⚧`)
+- Family members
+- Top 5 viewer friends (positive opinion)
+- Top 5 viewer rivals (negative opinion)
+- Social summary
+
+**Specific viewer lookup:**
 
 ---
 
