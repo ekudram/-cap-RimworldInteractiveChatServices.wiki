@@ -16,8 +16,6 @@ The `!pawn` command allows viewers to purchase and customize their own colonist 
 
 ### Information Commands:
 ```bash
-!pawn list races            # Show available races
-!pawn list xenotypes        # Show available xenotypes
 !pawn mypawn                # Check your current pawn status
 ```
 
