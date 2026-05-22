@@ -32,6 +32,8 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 💲 `!pricecheck` - Get the exact price of an item
 - 🛍️ `!buy` - Purchase items or pawns from the store
 - 👤 [!pawn](Pawn-Purchase-Command) - Purchase a Pawn and join the Colony
+- 🧬 `!races` - List all available races  <- RICS 1.37
+- 🧪 `!xenotype` - List all available xenotypes for a race (`!xenotype <race>`) <- RICS 1.37
 - ⚡ `!use` - Use an item immediately
 - 🛡️ `!equip` - Equip an item to your pawn
 - 👕 `!wear` - Wear apparel on your pawn
