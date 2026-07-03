@@ -2,94 +2,98 @@
 
 ![Traits Editor Dialog](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/TraitsEditor.png?raw=true)
 
-The Traits Editor allows you to configure which traits viewers can add or remove from their pawns using chat commands, along with setting custom prices for each trait operation. 🎮
+The **Traits Editor** lets you decide which personality traits viewers can add or remove from their pawns, and how many coins those actions cost.
+
+This is great for balancing gameplay — you can make good traits expensive to add, or let viewers remove bad ones more easily.
+
+**Tip**: You need to have a game loaded (a save file open) so the editor can see all traits from the base game and your mods.
 
 ---
 
-## Interface Overview 🔍
+## How to Open the Traits Editor
 
-### Header Section
-- **Search Bar** 🔍 - Filter traits by name, description, or mod source
-- **Sort Buttons** 📊 - Organize traits by Name, Add Price, Remove Price, or Mod Source
-- **Action Buttons** ⚡ - Bulk operations for managing traits
+1. Load a RimWorld save.
+2. Click the **RICS** button in the bottom-right corner of the screen.
+3. Select **Traits Editor**.
 
-### Left Panel: Mod Sources 📚
-- Shows all mods that contribute traits to your game
-- Displays trait counts for each mod source 📈
-- Click any mod to filter traits by that source
-- "All" shows all available traits
-
-### Main Panel: Traits List 📋
-- **Trait Information** 📝 - Name, description, stats, and conflicts
-- **Toggle Controls** 🎛️ - Enable/disable add/remove operations and limit bypass
-- **Price Controls** 💰 - Set custom prices with reset functionality
+You can also open it from:
+- Mod Settings → RICS → Game Events & Cooldowns tab
+- The main menu before loading a save
 
 ---
 
-## Trait Configuration ⚙️
+## Understanding the Layout
 
-### Availability Toggles
-- **Can Add** ➕ - Allows viewers to add this trait to their pawns
-- **Can Remove** ➖ - Allows viewers to remove this trait from their pawns  
-- **Bypass Limit** 🚀 - Ignores normal trait limit restrictions when adding
+### Left Side – Mod Sources
+- Lists every mod that adds traits.
+- Click **All** to see everything, or click a specific mod to filter just its traits.
+- Shows how many traits each mod contributes.
 
-### Price Settings
-- **Add Price** 💵 - Cost for viewers to add this trait (default: ~500 silver)
-- **Remove Price** 💸 - Cost for viewers to remove this trait (default: ~800 silver)
-- **Reset** 🔄 - Reverts price to automatically calculated default
+### Top Bar
+- **Search bar**: Type part of a trait name (e.g. "tough" or "fast") to filter the list instantly.
+- **Sort buttons**: Click to sort by Name, Add Price, Remove Price, or Mod Source. Click again to reverse the order.
 
-### Trait Information Display
-- **Name** 🏷️ - The trait's display name
-- **Description** 📄 - Full trait description with pawn variables replaced
-- **Stats** 📊 - Any stat modifiers the trait provides
-- **Conflicts** ⚠️ - Traits that cannot be combined with this one
+### Main List
+For each trait you see:
+- **Name and description** — What the trait does.
+- **Can Add** checkbox — Turn this on so viewers can buy the trait for their pawn.
+- **Can Remove** checkbox — Turn this on so viewers can pay to remove the trait.
+- **Bypass Limit** checkbox — Allow adding this trait even if the pawn already has the maximum number of traits.
+- **Add Price** — How many coins it costs to add this trait.
+- **Remove Price** — How many coins it costs to remove this trait.
+- **Reset** buttons next to prices — Put the price back to the default.
 
----
-
-## Bulk Operations 🗃️
-
-### Reset Prices
-- Resets all trait prices to automatically calculated defaults 🔄
-- Cannot be undone - confirmation dialog appears ⚠️
-
-### Enable/Disable Menus
-- **Enable All Traits** ✅ - Makes all traits available for add/remove
-- **Disable All Traits** ❌ - Disables all traits from being added/removed
-- **Enable/Disable by Mod Source** 📦 - Bulk operations for specific mods
+Click the trait name or icon for more details if you want to read the full description.
 
 ---
 
-## Sorting & Filtering 🔄
+## Making Changes
 
-### Sort Methods
-- **Name** 🔤 - Alphabetical order (A-Z or Z-A)
-- **Add Price** 💰 - Cost to add traits (low to high or high to low)
-- **Remove Price** 💸 - Cost to remove traits (low to high or high to low)  
-- **Mod Source** 📚 - Groups traits by originating mod
+### Editing One Trait
+1. Find the trait using search or by clicking its mod on the left.
+2. Check or uncheck the **Can Add** and **Can Remove** boxes.
+3. Type new numbers in the price boxes.
+4. Use **Bypass Limit** if you want to let viewers add it even when they already have lots of traits.
 
-### Search Features
-- Searches trait names, descriptions, definition names, and mod sources 🔍
-- Case-insensitive matching
-- Real-time filtering as you type ⚡
+Changes save automatically as you make them.
 
----
-
-## Usage Tips 💡
-
-- **Balance Considerations** ⚖️ - Higher impact traits should generally cost more
-- **Conflict Management** 🤝 - Traits with many conflicts may be priced lower
-- **Mod Integration** 🔌 - New mod traits automatically appear in the editor
-- **Stream Safety** 🛡️ - Disable problematic traits that could break game balance
-- **Economic Control** 💎 - Adjust prices to match your colony's economic progression
-
-💾 Changes are saved automatically when you close the window or modify settings.
+### Using Bulk Tools (Top of the window)
+- Buttons to **Enable All** or **Disable All** traits at once.
+- Options to enable/disable traits from a specific mod.
+- **Reset All Prices** — Returns every trait to its automatic default price (a confirmation will pop up).
 
 ---
 
-## Related Links 🔗
+## Backups & Saving
+
+At the very bottom of the window you'll see backup buttons (same as the Store Editor):
+
+- **Save Backup** — Makes a quick dated copy of your current trait settings.
+- **Load Backup** — Loads the most recent backup.
+- **Save As...** — Save your trait settings to a file with a name you choose.
+- **Load file** — Load a previously saved traits file.
+- **Delete file** — Remove a saved file.
+- **Close** — Close the window (all changes are already saved).
+
+---
+
+## Tips for Good Use
+
+- Make strong or very useful traits cost more to add.
+- Make bad traits cheaper to remove (or even free to add if you want chaos).
+- Use the mod source list to quickly turn off traits from a mod that's causing balance problems.
+- If a trait has many conflicts with others, you might want to price it lower.
+- Test changes in a new colony before using them on your main stream save.
+
+**Note**: Viewers use commands like `!addtrait`, `!removetrait`, and `!replacetrait` (and `!traits` to list them). The prices and availability you set here directly control what they can do.
+
+---
+
+## Related Pages
+
 - [Editors Overview](Editors)
-- [Pawn Queue Management](Pawn-Queue-Management)
-- [Settings Economy](SettingsEconomy)
+- [Trait Commands](Trait-Commands) — How viewers use the traits in chat
+- [Economy Settings](SettingsEconomy) — Control how fast viewers earn coins
 - [Commands](Commands)
 
 **Next**: [Weather Editor](Weather-Editor) 🌤️

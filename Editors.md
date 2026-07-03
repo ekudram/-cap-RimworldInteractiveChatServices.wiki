@@ -2,17 +2,18 @@
 
 ![Editors Overview](https://via.placeholder.com/800x400?text=Editors+Overview)
 
-The Editors section provides powerful in-game tools for customizing every aspect of your interactive chat experience. Access these editors through the Game Events & Cooldowns tab or directly from the mod settings menu.
+The Editors section gives you easy in-game tools to customize what your viewers can do. Use them to control prices, traits, events, weather, and more.
+
+Open them from the RICS button in the bottom right, or from Mod Settings.
 
 ---
 
 ## 📋 Available Editors
 
 ### 🛒 [Store Editor](Store-Editor)
-Manage purchasable items, weapons, apparel, and resources
-- **Purpose**: Control what viewers can buy from the store
-- **Access**: Prices, availability, categories, and restrictions
-- **Use Case**: Create custom item shops, balance economy
+Control exactly what viewers can buy and how much things cost.
+- Simple guide: Turn items on/off, change prices, set buy limits, and apply quality rules.
+- Great for keeping the economy fair.
 
 ### 🧬 [Traits Editor](Traits-Editor)  
 Customize available traits and their properties
