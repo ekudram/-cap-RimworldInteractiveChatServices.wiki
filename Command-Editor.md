@@ -2,60 +2,114 @@
 
 ![Command Editor Dialog](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/CommandEditor.png?raw=true)
 
-The Command Editor gives you complete control over every chat command in your stream. Customize permissions, cooldowns, costs, and advanced settings for each command to create the perfect interactive experience! ⚙️
+The **Command Editor** lets you turn commands on or off, change how often viewers can use them, set costs, create shortcuts (aliases), and tweak special options for certain commands.
+
+This is where you fine-tune exactly what your chat can do in the game.
+
+**Tip**: Changes usually take effect immediately or after restarting the stream/chat connection.
 
 ---
 
-## Interface Overview 🔍
+## Finding Commands
 
-### Header Section
-- **Total Commands Counter** 📊 - Shows total and filtered command counts
-- **Search Bar** 🔍 - Find commands by name or description
-- **Sort Buttons** 📊 - Organize by Name, Category, or Status
+- The left side lists all commands.
+- Use the **Search** bar to type part of a command name (like "raid" or "buy").
+- Click **Sort** buttons to order by Name, Category, or whether they're enabled.
+- Commands are color-coded by who can use them:
+  - Red = Broadcaster only (you)
+  - Green = Moderators
+  - Gold = VIPs
+  - Blue = Subscribers
+  - White = Everyone
 
-### Left Panel: Command List ⌨️
-- Color-coded commands based on permission level:
-  - **Broadcaster** 🔴 - Red (streamer-only commands)
-  - **Moderator** 🟢 - Green (moderator access)
-  - **VIP** 🟡 - Gold (VIP supporters)
-  - **Subscriber** 🔵 - Blue (subscriber access)
-  - **Everyone** ⚪ - White (all viewers)
-- **Disabled Commands** ⚫ - Grayed out with "[DISABLED]" label
-- Click any command to select and configure
+Disabled commands are grayed out.
 
-### Right Panel: Command Details ⚙️
-- **Basic Information** 📝 - Command trigger and description
-- **Basic Settings** 🎛️ - Enable/disable and cooldown controls
-- **Advanced Settings** 🔧 - Aliases, usage limits, and game day cooldowns
-- **Command-Specific Settings** 🎯 - Special configurations for raids, military aid, and events
+Click any command to edit its settings on the right.
 
 ---
 
-## Command Configuration ⚙️
+## Editing a Command
 
-### Basic Settings
-- **Enabled Toggle** ✅ - Activate or deactivate the command
-- **Command Cooldown** ⏰ - Seconds between uses (1-60 seconds)
-- **Cost Setting** 💰 - Coin cost for commands that support it
+### Basic Controls
+- **Enabled**: Check the box so viewers can use it. Uncheck to turn it off completely.
+- **Cooldown**: Set how many seconds must pass between uses (short for common commands, longer for powerful ones).
+- **Cost** (if available): How many coins it costs to use.
 
-### Advanced Settings
-- **Command Alias** 🔤 - Create custom shortcuts (e.g., "bp" for !backpack)
-- **Max Uses Per Session** 📊 - Limit command uses per game load
-- **Game Days Cooldown** 📅 - Restrict usage for multiple in-game days
+### Permission Level
+Choose who is allowed:
+- Broadcaster (only you)
+- Moderator
+- VIP
+- Subscriber
+- Everyone
 
-### Permission Levels 🛡️
-- **Broadcaster** ⭐ - Streamer only (highest level)
-- **Moderator** 🛡️ - Channel moderators
-- **VIP** 💎 - Special supporters
-- **Subscriber** 🔔 - Subscribed viewers
-- **Everyone** 👥 - All chat participants
+### Aliases (Shortcuts)
+Create shorter versions.
+- Example: Set `bp` so viewers can type `bp` instead of `!backpack`.
+- Don't include the ! when setting aliases.
+- The full command still works.
+
+### Other Limits
+- **Max Uses Per Session**: Limit how many times it can be used after loading the game (set to 0 for unlimited).
+- **Game Days Cooldown**: Limit some commands to once every few in-game days.
 
 ---
 
-## Special Command Types 🎯
+## Special Commands
 
-### Event Commands 🎪
-- **Raid** ⚔️ - Enemy attack events with wagering
+Some have extra options when selected:
+- **Raid commands**: Choose which raid types viewers can call and set wager settings.
+- **Military Aid**: Control reinforcement strength and betting.
+- **Events**: Link to global cooldowns.
+
+These extra settings appear in the details panel when you select them.
+
+---
+
+## Bulk Tools
+
+Look for buttons at the top or in menus for:
+- Enable or disable groups of commands at once.
+- Reset settings for many commands.
+- Other quick bulk changes.
+
+---
+
+## Backups
+
+Bottom of the window:
+- **Save Backup**: Quick dated copy of all command settings.
+- **Load Backup**: Restore from the latest backup.
+- **Save As / Load file**: Save or load named settings files.
+- **Delete file**: Remove saved files.
+- **Close**: Close (settings save automatically).
+
+Back up before experimenting.
+
+---
+
+## Tips
+
+- Use short cooldowns (5-15s) for harmless commands and longer ones for big events.
+- Create easy aliases for commands people use a lot.
+- Start most commands with "Everyone" permission and raise it for powerful ones.
+- Match costs to how fast viewers earn coins.
+- Check the main **Commands** page for descriptions of what each command does.
+
+All changes save when you close the window or as you make them.
+
+
+
+
+---
+
+## Related Links
+
+- [Editors Overview](Editors)
+- [Commands](Commands) — full list with descriptions
+- [Settings Game Events](SettingsGameEvents) — event cooldowns
+
+**Next**: [Pawn Races](Pawn-Races) 👽
 - **Military Aid** 🎖️ - Friendly reinforcement events
 - **Event Cooldown System** ⏳ - Integrated with global event management
 - **Global Limit Tracking** 📈 - Respects overall event caps
@@ -134,7 +188,7 @@ The Command Editor gives you complete control over every chat command in your st
 - **Friendly Unit Control** 👥 - Manage ally types and numbers
 - **Strategic Timing** ⏰ - Integration with event systems
 
-### Event Commands 🎪
+
 - **Cooldown Integration** ⏳ - Works with global event timers
 - **Limit Management** 📊 - Per-command and global caps
 - **Karma Impact** ⚖️ - Moral consequences for events
