@@ -27,6 +27,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - ➖ `!removetrait` - Remove a trait from your pawn
 - 🔄 `!replacetrait` - Replace one trait with another
 - 🛠️ `!settraits` - Add and replace traits in bulk. Usage: `!settraits [trait_name1] [trait_name2]...`
+- 📜 `!traits` - List all available traits for purchase
 
 ### 🛒 [Purchase Commands](Purchase-Commands)
 - 💲 `!pricecheck` - Get the exact price of an item
@@ -46,6 +47,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 🎖️ `!militaryaid` - Call for military reinforcements
 - ⚔️ `!raid` - Call a hostile raid on the colony
 - 📚 `!raidinfo` - Show information about available raid types
+- 🚀 `!joinraid` - Join an active Twitch raid (if one is running)
 
 ### ℹ️ [Information Commands](Information-Commands)
 - 📦 `!purchaselist` - List available items for purchase
@@ -57,6 +59,8 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - ℹ️ `!modinfo` - Shows Mod version and Github Location
 - ⚙️ `!modsettings` - Shows various mod settings
 - 💰 `!wealth` - Shows Wealth of Colony
+- ⚙️ `!karmasettings` - Show current karma system configuration and rates
+- 📖 `!storyteller` - Returns the name of the current storyteller and difficulty level (e.g. Cassandra / Adventure Story)
 - ❓ `!help` - Links to this page
 - 📋 `!commands` - List all available commands
 - 🔎 [`!lookup`](lookup-Command) - Search store items, game events, weather, or traits
@@ -95,6 +99,7 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 ### 🧪 [Test Commands](Test-Commands)
 - 👋 `!hello` - Simple test command
 - 🦙 `!CaptoLamia` - CaptoLamia's test command
+- (AI ChatBot command `ricsaichatbot` exists internally but is disabled by default and not intended for normal use)
 
 ---
 

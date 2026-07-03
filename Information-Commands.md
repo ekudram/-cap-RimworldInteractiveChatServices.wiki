@@ -113,4 +113,21 @@ The `!lookup` command allows viewers to search across all available items, event
 - **Output**: `Available commands: !coins, !buy, !event, !weather, !raid, ...`
 - **Usage**: Discover what commands you can use
 
+### 📖 !storyteller
+- **Purpose**: Returns the name of the current storyteller and difficulty level
+- **Output example**: `Storyteller: Cassandra | Difficulty: Adventure Story`
+- **Usage**: Check the current storyteller (e.g. Cassandra, Phoebe, Randy) and the difficulty preset
+- **Notes**: Requires an active game. Shows "No active storyteller." if none is set.
+- **Source**: Defined in ViewerCommands.cs as class Storyteller. Command description from Defs: "Returns the name of the current storyteller and difficulty level."
+
+### ⚙️ !karmasettings
+- **Purpose**: Displays the current karma system settings (range, decay rates, event gains/losses, store multipliers)
+- **Usage**: `!karmasettings` to see how karma is configured for viewers and economy
+- **Notes**: Useful for streamers to confirm settings live.
+
+### 🚀 !joinraid
+- **Purpose**: Allows a viewer to join an active Twitch raid (if one is running)
+- **Usage**: `!joinraid`
+- **Notes**: Requires Twitch service and an active raid event. Defined in JoinRaid class.
+
 These information commands work together to help viewers understand what's available and how to interact with the game effectively! 🎮
