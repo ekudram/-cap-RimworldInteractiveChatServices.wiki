@@ -2,161 +2,101 @@
 
 ![Pawn Races Dialog](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/PawnRaces.png?raw=true)
 
-The Pawn Races editor allows you to configure which humanlike races and xenotypes viewers can purchase for their pawns. Control availability, pricing, age ranges, and genetic modifications to create the perfect colony diversity! 🧬
+The **Pawn Races** editor lets you choose which races (and xenotypes if you have Biotech) viewers can buy for their pawns.
+
+You can turn races on or off, change their base price, set age limits, and control which genetic types are available.
+
+This helps keep your colony themed or stop overpowered modded races from being too common.
+
+**Tip**: Load a save so the editor can see all races and xenotypes from your mods.
 
 ---
 
-## Interface Overview 🔍
+## How to Open Pawn Races
 
-### Header Section
-- **Total Races Counter** 📊 - Shows total and filtered race counts
-- **Search Bar** 🔍 - Find races by name or description
-- **Sort Buttons** 📊 - Organize by Name, Category, or Status
+1. Load a save game.
+2. Click the **RICS** button in the bottom-right.
+3. Select **Pawn Races**.
 
-### Left Panel: Race List 👥
-- **Enabled Races** ✅ - Available for viewer purchase
-- **Disabled Races** ❌ - Grayed out with "[DISABLED]" label
-- **Color Coding** 🎨 - Visual status indicators
-- Click any race to select and configure
-
-### Right Panel: Race Details ⚙️
-- **Basic Information** 📝 - Race description and technical details
-- **Basic Settings** 🎛️ - Enable/disable and pricing controls
-- **Xenotype Settings** 🧬 - Genetic modification options (Biotech DLC)
-- **Advanced Settings** 🔧 - Age ranges and customization
+Also in Mod Settings → RICS → Game Events & Cooldowns.
 
 ---
 
-## Race Configuration ⚙️
+## Layout
 
-### Basic Settings
-- **Enabled Toggle** ✅ - Allow or block this race from being purchased
-- **Base Price** 💰 - Coin cost for purchasing pawns of this race
-- **Default Pricing** 💎 - Automatically calculated based on market value
+### Left Side – Race List
+- All humanlike races from the game and your mods show up here.
+- Use the search bar to find a race quickly.
+- Click a mod source on the left to filter by mod.
+- Enabled races look normal; disabled ones are grayed out.
 
-### Age Range Settings 📅
-- **Minimum Age** 👶 - Youngest allowed age (4-120 years)
-- **Maximum Age** 👴 - Oldest allowed age (min age to 120 years)
-- **Age Validation** ✅ - Ensures logical age ranges
-- **Default Range** 🎯 - 16-65 years for balanced gameplay
-
----
-
-## Xenotype Management 🧬
-
-### Biotech DLC Integration
-- **Automatic Detection** 🔍 - Only shows if Biotech is active
-- **Xenotype Restrictions** 🛡️ - Respects race-specific genetic limitations
-- **Custom Xenotypes** 🎨 - Allow viewer-created genetic profiles
-
-### Xenotype Enable/Disable
-- **Individual Toggles** ✅ - Enable specific xenotypes per race
-- **Smart Defaults** 🧠 - Baseliner always enabled, race-appropriate xenotypes auto-enabled
-- **Visual Organization** 📊 - Clear list of available genetic options
-
-### Xenotype Pricing 💰
-- **Price Multipliers** 📈 - Adjust cost based on genetic complexity
-- **Custom Pricing** ⚡ - Set different costs for each xenotype
-- **Balance Control** ⚖️ - Expensive modifications cost more
+### Right Side – Details
+When you click a race you can:
+- Turn it **Enabled** or off.
+- Change the **Base Price** (how many coins it costs).
+- For Biotech: turn individual **Xenotypes** on or off and adjust their price multiplier.
+- Set **Minimum Age** and **Maximum Age** for pawns of this race.
 
 ---
 
-## Race Types & Categories 🎭
+## Basic Controls
 
-### Core Races
-- **Human** 👤 - Standard RimWorld colonists
-- **Custom Races** 🎨 - Mod-added humanlike species
-- **Alien Races** 👽 - Non-human humanoid species
-- **Fantasy Races** 🧙 - Mythological and fictional species
-
-### Race Characteristics
-- **Humanlike Classification** 🏷️ - All configurable races are humanlike
-- **Mod Integration** 🔌 - Automatically detects new race mods
-- **Description Display** 📝 - Shows race lore and characteristics
-- **Technical Details** 🔧 - Def names and mod sources
+- **Enabled**: Check this so viewers can buy pawns of this race.
+- **Base Price**: Make rare or strong races more expensive.
+- **Age Range**: Set reasonable min/max ages (example: 16-65).
 
 ---
 
-## Search & Organization 🔍
+## Xenotypes (with Biotech)
 
-### Finding Races
-- **Name Search** 🔤 - Find by display name (e.g., "Human", "Elf")
-- **Description Search** 📝 - Search race descriptions and lore
-- **Def Name Search** 🔧 - Technical definition name searching
-- **Real-time Filtering** ⚡ - Instant results as you type
+- You’ll see a list of possible genetics for that race.
+- Toggle which ones viewers can choose.
+- Set price multipliers so fancy genetics cost more.
 
-### Sorting Options
-- **Alphabetical** 🔤 - A-Z or Z-A by race name
-- **Category** 📂 - Group by mod source (Core, Modded, etc.)
-- **Status** 🎯 - Sort by enabled/disabled state
-- **Toggle Direction** 🔄 - Ascending or descending order
+Baseliner (normal) is usually left on.
 
 ---
 
-## Pricing Strategy 💰
+## Bulk Tools
 
-### Base Price Calculation
-- **Market Value Based** 💎 - Uses RimWorld's economic system
-- **Human Baseline** 👤 - Standard human cost as reference
-- **Rarity Scaling** 📊 - Rare races cost more than common ones
-- **Balance Considerations** ⚖️ - Game balance over realism
-
-### Xenotype Price Multipliers
-- **Baseliner** 🧬 - 1.0x (standard price)
-- **Complex Xenotypes** 🧪 - 1.5x-3.0x based on genetic complexity
-- **Custom Multipliers** ⚡ - Fine-tune for your economy
-- **Viewer Economy** 💹 - Balance costs with viewer coin income
+Top area has buttons to:
+- Enable or disable all races.
+- Do bulk changes by mod.
+- Reset prices to defaults.
 
 ---
 
-## Age Configuration 👶👴
+## Backups
 
-### Age Range Logic
-- **Minimum Age** 🔞 - Prevents underage colonists (starts at 4)
-- **Maximum Age** 🎂 - Controls lifespan limits (up to 120)
-- **Validation** ✅ - Ensures min ≤ max age
-- **Game Balance** ⚖️ - Prevents extreme age ranges
+Bottom has the usual:
+- Save Backup
+- Load Backup
+- Save As / Load file
+- Close
 
-### Recommended Ranges
-- **Balanced** ⚖️ - 16-65 years (standard gameplay)
-- **Realistic** 📊 - 18-80 years (lifespan-based)
-- **Fantasy** 🧙 - 20-300 years (for long-lived races)
-- **Restrictive** 🛡️ - 25-50 years (controlled demographics)
+Changes save automatically.
 
 ---
 
-## Best Practices 💡
+## Tips
 
-### Race Enablement Strategy
-- **Start Simple** 🏁 - Enable core races first
-- **Progressive Unlocking** 📈 - Add mod races as colony grows
-- **Theme Consistency** 🎨 - Enable races that fit your story
-- **Balance Considerations** ⚖️ - Disable overpowered races
+- Start with core races and add modded ones slowly.
+- Make very powerful races expensive.
+- Use age limits so you don’t get weird age pawns.
+- For Biotech, be careful with very strong xenotypes.
+- Match prices to how fast your viewers earn coins.
 
-### Xenotype Management
-- **Baseliner First** 🧬 - Always keep standard human available
-- **Race-Appropriate** 🎯 - Enable xenotypes that fit the race lore
-- **Complexity Control** 🧪 - Limit extremely powerful genetic combinations
-- **Custom Xenotypes** 🎨 - Allow for viewer creativity and expression
-
-### Economic Balance
-- **Progressive Pricing** 💹 - Higher costs for rare/powerful races
-- **Xenotype Scaling** 📈 - Genetic modifications increase price
-- **Viewer Affordability** 💰 - Balance with coin earning rates
-- **Colony Development** 🏗️ - Adjust prices as colony wealth grows
+Viewers use `!pawn`, `!races`, and `!xenotype` commands.
 
 ---
 
-## Technical Features 🔧
+## Related Links
 
-### Settings Persistence
-- **Auto-Save** 💾 - Changes save automatically
-- **JSON Storage** 📁 - Human-readable configuration files
-- **Mod Compatibility** 🔌 - Works with all humanlike race mods
-- **Backup Safe** 🛡️ - Settings survive game updates
+- [Editors Overview](Editors)
+- [Pawn Queue Management](Pawn-Queue-Management)
+- [Commands](Commands)
 
-### Integration Points
-- **Biotech DLC** 🧬 - Full xenotype system integration
+**Next**: [Quality and Research Settings](Quality-Research-Settings) (already up to date) 🔬
 - **Alien Framework** 👽 - Support for Human Alien Race mods
 - **Economy System** 💰 - Seamless coin cost integration
 - **Pawn Generation** 👤 - Proper age and genetic application

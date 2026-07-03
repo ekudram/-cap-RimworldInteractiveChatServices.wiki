@@ -2,103 +2,95 @@
 
 ![Weather Editor Dialog](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/WeatherEditor.png?raw=true)
 
-The Weather Editor allows you to configure which weather types viewers can purchase to change the current weather in your colony using chat commands. Control costs, karma types, and availability for all weather events! 🌈
+The **Weather Editor** lets you control which weather types viewers can buy to change the weather in your colony, and how much those changes cost.
+
+You can turn weather events on or off, set their price in coins, and choose whether triggering them gives positive, neutral, or negative karma.
+
+**Tip**: Load a save game so the editor can see all weather from the base game and your mods.
 
 ---
 
-## Interface Overview 🔍
+## How to Open the Weather Editor
 
-### Header Section
-- **Search Bar** 🔍 - Filter weather types by name, description, or mod source
-- **Sort Buttons** 📊 - Organize weather by Name, Cost, or Mod Source
-- **Action Buttons** ⚡ - Bulk operations for managing weather types
+1. Load a RimWorld save.
+2. Click the **RICS** button in the bottom-right.
+3. Select **Weather Editor**.
 
-### Left Panel: Mod Sources 📚
-- Shows all mods that contribute weather types to your game
-- Displays weather counts for each mod source 📈
-- Click any mod to filter weather by that source
-- "All" shows all available weather types
-
-### Main Panel: Weather List 📋
-- **Weather Information** 📝 - Name and description of each weather type
-- **Enable Toggle** 🎛️ - Activate or deactivate weather for purchase
-- **Cost Controls** 💰 - Set base cost and karma type for each weather
+You can also open it from Mod Settings → RICS → Game Events & Cooldowns.
 
 ---
 
-## Weather Configuration ⚙️
+## Understanding the Screen
 
-### Availability Settings
-- **Enabled** ✅ - Allows viewers to purchase this weather type via chat commands
-- When disabled, the weather type cannot be bought by viewers ❌
+### Left Side – Mod Sources
+- Lists every mod that adds weather types.
+- Click **All** or a specific mod to filter the list.
+- Shows how many weather events each mod contributes.
 
-### Pricing & Karma Settings
-- **Cost** 💵 - Base silver cost for viewers to trigger this weather (default: ~200 silver)
-- **Karma Type** ⚖️ - Determines the karma impact of using this weather:
-  - **Good** 😇 - Positive karma for beneficial weather
-  - **Neutral** 😐 - No karma impact for balanced weather  
-  - **Bad** 😈 - Negative karma for harmful weather
-- **Reset** 🔄 - Reverts cost to automatically calculated default
+### Top Bar
+- **Search bar**: Type part of a weather name (e.g. "rain" or "fog") to filter instantly.
+- **Sort buttons**: Sort by Name, Cost, or Mod Source. Click again to reverse.
 
-### Weather Information Display
-- **Name** 🏷️ - The weather type's display name (automatically capitalized)
-- **Description** 📄 - Detailed explanation of the weather effects and conditions
-
----
-
-## Bulk Operations 🗃️
-
-### Reset Prices
-- Resets all weather costs to automatically calculated defaults 🔄
-- Cannot be undone - confirmation dialog appears ⚠️
-
-### Enable/Disable Menus
-- **Enable All Weather** ✅ - Makes all weather types available for purchase
-- **Disable All Weather** ❌ - Disables all weather types from being purchased
-- **Enable/Disable by Mod Source** 📦 - Bulk operations for specific mods
+### Main List
+For each weather type you’ll see:
+- **Name and description** — What the weather does.
+- **Enabled** checkbox — Turn it on so viewers can buy it.
+- **Cost** — How many coins it costs to trigger this weather.
+- **Karma Type** — Good (positive karma), Neutral, or Bad (negative karma).
+- **Reset** button — Return the cost to the default value.
 
 ---
 
-## Sorting & Filtering 🔄
+## Making Changes
 
-### Sort Methods
-- **Name** 🔤 - Alphabetical order (A-Z or Z-A)
-- **Cost** 💰 - Base cost (low to high or high to low)
-- **Mod Source** 📚 - Groups weather by originating mod
+### Editing One Weather Type
+1. Find it using search or by filtering the mod list on the left.
+2. Check or uncheck **Enabled** to let viewers buy it or not.
+3. Change the **Cost** number.
+4. Pick the **Karma Type** (Good / Neutral / Bad) to decide how it affects karma.
+5. Use **Reset** if you want to go back to the automatic default price.
 
-### Search Features
-- Searches weather names, descriptions, definition names, and mod sources 🔍
-- Case-insensitive matching
-- Real-time filtering as you type ⚡
+Changes save automatically.
 
----
-
-## Usage Tips 💡
-
-- **Economic Balance** ⚖️ - More impactful weather should generally cost more
-- **Karma Strategy** 🎯 - Use karma types to encourage/discourage certain weather
-- **Mod Integration** 🔌 - New mod weather automatically appears in the editor
-- **Stream Management** 🎮 - Disable disruptive weather during critical gameplay
-- **Theme Control** 🎨 - Enable weather that fits your colony's biome and story
-
-💾 Changes are saved automatically when you close the window or modify settings.
+### Bulk Tools
+Use the top buttons for quick changes across many weather types:
+- Enable or disable everything at once.
+- Enable/disable all weather from one specific mod.
+- Reset all prices to defaults (with a confirmation).
 
 ---
 
-## Weather Impact Examples 🌦️
+## Backups and Saving
 
-- **Clear** ☀️ - Generally positive, low cost
-- **Rain** 🌧️ - Beneficial for crops, moderate cost  
-- **Fog** 🌫️ - Neutral impact, low cost
-- **Toxic Rain** ☢️ - Harmful, high cost with bad karma
-- **Sand Storm** 🌋 - Very harmful, very high cost with bad karma
+Bottom of the window has the usual backup buttons:
+- **Save Backup** — Quick timestamped copy of your weather settings.
+- **Load Backup** — Load the latest backup.
+- **Save As...** — Save to a named file.
+- **Load file** — Load a saved file.
+- **Delete file** — Remove a saved file.
+- **Close** — Close the window.
+
+Everything saves as you edit.
 
 ---
 
-## Related Links 🔗
+## Tips for Using the Weather Editor
+
+- Make powerful or harmful weather (like toxic rain or storms) more expensive.
+- Use Karma Type to encourage or discourage certain weather (Good weather gives positive karma, Bad weather gives negative).
+- Disable weather that would be too disruptive during important moments in your stream.
+- Match costs to how fast your viewers earn coins.
+- After adding a new weather mod, check the new entries and set sensible prices.
+
+Viewers use commands like `!weather <type>` to change the weather (if enabled and they have the coins).
+
+---
+
+## Related Links
+
 - [Editors Overview](Editors)
 - [Events Editor](Events-Editor)
 - [Settings Game Events](SettingsGameEvents)
 - [Commands](Commands)
 
-**Next**: [Events Editor](Events-Editor) 🎪
+**Next**: [Events Editor](Events-Editor) ⚡

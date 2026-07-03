@@ -34,34 +34,27 @@ Configure game events viewers can trigger
 - **Use Case**: Balance event frequency, control game impact
 
 ### 👥 [Viewer Management](Viewer-Management)
-Handle viewer data, permissions, and statistics
-- **Purpose**: Manage individual viewer settings and history
-- **Access**: Coin balances, karma, purchase history, bans
-- **Use Case**: Moderate viewers, reset data, troubleshoot issues
+See and control everyone chatting with your stream.
+- Simple guide: Search viewers, edit their coins/karma, manage their pawns, ban people, or do bulk changes.
+- Great for moderation and keeping the economy fair.
 
 ### ⌨️ [Command Editor](Command-Editor)
-Customize chat commands and their behavior
-- **Purpose**: Modify existing commands or create new ones
-- **Access**: Command triggers, cooldowns, permissions
-- **Use Case**: Create custom commands, adjust command behavior
+Change how chat commands work.
+- Simple guide: Turn commands on/off, adjust cooldowns, set permissions, and create custom aliases.
+- Good for fine-tuning what viewers can do.
 
 ### 🧬 [Pawn Races](Pawn-Races)
-Configure pawn types and Xenotypes (DLC required)
-- **Purpose**: Manage available pawn races and genetic types
-- **Access**: Race availability, Xenotype settings, restrictions
-- **Use Case**: Theme-appropriate pawns, DLC content management
+Choose which races (and xenotypes) viewers can buy.
+- Simple guide: Enable/disable races, set prices, control age ranges, and pick available genetics (Biotech).
+- Useful for theme or balance.
 
 ### 📋 [Pawn Queue Management](Pawn-Queue-Management)
-Manage viewer pawn assignments and queue system
-- **Purpose**: Control how viewers get pawns and join the colony
-- **Access**: Queue settings, pawn offers, timeout durations
-- **Use Case**: Balance colony growth, manage pawn distribution
+Control the queue for viewers getting pawns.
+- Simple guide: Set how the queue works, adjust offer timers, and manage who gets what.
+- Helps keep pawn distribution fair.
 
 ### 🔬 [Quality and Research Settings](Quality-Research-Settings)
-Balance game progression and quality systems
-- **Purpose**: Configure research availability and item quality
-- **Access**: Research requirements, quality restrictions
-- **Use Case**: Control game progression, balance tech levels
+Control research and item quality (up to date).
 
 ---
 

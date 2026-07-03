@@ -2,174 +2,96 @@
 
 ![Viewer Management Dialog](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/ViewerManagement.png?raw=true)
 
-The Viewer Management system allows you to monitor and manage all viewers who interact with your stream. Track coins, karma, platform IDs, and assigned pawns while maintaining control over your community! 🎮
+The **Viewer Management** window lets you see and control everyone who chats with your stream. Check their coins and karma, manage their assigned pawns, ban troublemakers, or do changes for many viewers at once.
+
+This is your main place to moderate viewers and keep the economy fair.
+
+**Tip**: Open it with a game loaded so you can see pawn portraits and assignments.
 
 ---
 
-## Interface Overview 🔍
+## Finding and Selecting Viewers
 
-### Header Section
-- **Total Viewers Counter** 📊 - Shows total and filtered viewer counts
-- **Search Bar** 🔍 - Find viewers by username or display name
-- **Sort Buttons** 📊 - Organize by Username, Coins, or Karma
-- **Mass Actions Menu** ⚡ - Bulk operations for managing all viewers
+The left side of the window shows a list of everyone who has used your stream.
 
-### Left Panel: Viewer List 👥
-- Color-coded usernames based on role:
-  - **Broadcaster** 🔴 - Bright red (you!)
-  - **Moderators** 🟢 - Green (channel mods)
-  - **VIPs** 🟡 - Gold (special supporters)
-  - **Subscribers** 🔵 - Blue (subscribed viewers)
-  - **Banned Users** ❌ - Red (banned from interaction)
-- Click any viewer to select and view details
+- Type in the **Search** bar to quickly find someone by their Twitch name or display name.
+- Click the **Sort** buttons at the top to order the list by Username, Coins, or Karma.
+- Viewers are color-coded so you can spot roles fast:
+  - Bright red = You (the streamer)
+  - Green = Your channel moderators
+  - Gold = VIPs
+  - Blue = Subscribers
+  - Red text = Banned users
 
-### Right Panel: Viewer Details 📋
-- **Pawn Assignment** 🎭 - Current assigned pawn with portrait
-- **Platform IDs** 🌐 - Twitch and other platform user IDs
-- **Economy Controls** 💰 - Manage coins and karma values
-- **Activity Tracking** 📈 - Message counts and last seen timestamps
-- **Ban Controls** 🚫 - Ban/unban viewers from interaction
+Click any name in the list to bring up their details on the right side.
 
 ---
 
-## Viewer Roles & Colors 🎨
+## Managing a Selected Viewer
 
-### Role Hierarchy
-- **Broadcaster** ⭐ - Streamer (highest priority)
-- **Moderator** 🛡️ - Channel moderators
-- **VIP** 💎 - Special supporters
-- **Subscriber** 🔔 - Subscribed viewers  
-- **Regular Viewer** 👤 - Standard chat participants
-- **Banned** 🚫 - Blocked from using commands
+When you select someone, the right panel shows what you can do:
 
-### Visual Identification
-- Each role has distinct color coding in the viewer list
-- Banned users are clearly marked with red text
-- Active viewers show real-time status
-- Role badges appear in detail headers
+### Their Pawn
+- You’ll see a picture of the pawn they currently control (if any).
+- Click **Unassign Pawn** to free them so they can get a new one later.
+- If they had a dead pawn, there are tools to clear those assignments.
 
----
+### Coins and Karma
+- See their current balances.
+- Use the fields to **Give**, **Take**, or **Set** exact numbers for coins or karma.
+- Changes happen immediately.
 
-## Pawn Assignment Management 🎭
+### Ban or Unban
+- Ban a viewer if they’re causing problems — they won’t be able to use most commands anymore.
+- You can unban them anytime the same way.
+- Banned users still appear in the list so you can manage them.
 
-### Assigned Pawn Display
-- **Live Portrait** 🖼️ - Real-time pawn rendering with current appearance
-- **Health Status** ❤️ - Current health percentage and condition
-- **Location Info** 🗺️ - Current map position or status
-- **Race & Name** 👤 - Pawn type and assigned name
-
-### Pawn Management Actions
-- **Unassign Pawn** 🔄 - Remove current pawn assignment
-- **Clear Deceased** 💀 - Remove assignments for dead pawns
-- **Portrait Preview** 👀 - Visual representation of assigned pawn
+### Extra Info
+- Their platform ID (Twitch username, etc.)
+- How many messages they’ve sent and when they were last active.
 
 ---
 
-## Economy Controls 💰
+## Bulk / Mass Actions
 
-### Coin Management
-- **Current Balance** 💵 - Display current coin total
-- **Give Coins** ➕ - Add specified amount to balance
-- **Take Coins** ➖ - Remove specified amount from balance  
-- **Set Coins** ⚡ - Directly set to specific amount
-- **Input Validation** ✅ - Ensures values stay within limits
+Click the **Mass Actions** button (top right) for tools that affect lots of people at once:
 
-### Karma Management
-- **Current Karma** ⚖️ - Display current karma level
-- **Karma Limits** 📏 - Respects global min/max karma settings
-- **Adjustment Tools** 🛠️ - Give, take, or set karma values
-- **Role Impact** 🎯 - Some roles may have karma modifiers
+- **Award Coins to Active** — Give coins to everyone who is currently watching and chatting.
+- **Reset All Coins** — Put everyone back to the starting coin amount.
+- **Reset All Karma** — Reset everyone’s karma.
+- **View Statistics** — See totals like how many active viewers you have, total coins in the system, role breakdown, etc.
+
+These actions usually ask for confirmation first so you don’t make big mistakes by accident.
 
 ---
 
-## Activity Tracking 📈
+## Backups
 
-### Viewer Statistics
-- **Message Count** 💬 - Total messages sent in chat
-- **Last Seen** 🕒 - Timestamp of last activity
-- **Active Status** 🔴 - Real-time "Active Now" indicator
-- **Inactivity Tracking** ⏰ - Time since last activity in minutes
+At the bottom of the window you have simple backup tools:
 
-### Platform Integration
-- **Twitch IDs** 📺 - Public Twitch user identifiers
-- **Multi-Platform** 🌐 - Support for multiple streaming platforms
-- **ID Management** 🔑 - Track viewers across different platforms
+- **Save Backup** — Makes a quick dated copy of all your viewer data.
+- **Load Backup** — Loads the latest backup if you need to undo changes.
+- **Close** — Just close the window (everything saves automatically).
+
+Use backups before doing big mass resets.
 
 ---
 
-## Mass Actions ⚡
+## Useful Tips
 
-### Bulk Operations Menu
-- **Award Coins to Active** 💰 - Reward all currently active viewers
-- **Reset All Coins** 🔄 - Set all viewers to starting coin amount
-- **Reset All Karma** ⚖️ - Set all viewers to starting karma level
-- **View Statistics** 📊 - Show comprehensive viewer analytics
-
-### Confirmation Dialogs
-- **Safety Checks** ⚠️ - All mass actions require confirmation
-- **Undo Protection** 🛡️ - Prevents accidental bulk changes
-- **Success Feedback** ✅ - Clear messages after operations complete
+- Check this window regularly to keep an eye on the economy and spot issues early.
+- Use the colors to quickly find your mods or VIPs.
+- Clear out dead pawn assignments so the queue keeps moving.
+- Only ban for serious problems — most issues can be handled by talking to the person first.
+- The data saves as you work, but keep backups just in case.
 
 ---
 
-## Ban Management 🚫
+## Related Links
 
-### Ban Controls
-- **Ban Viewer** 🚫 - Prevent viewer from using commands
-- **Unban Viewer** ✅ - Restore command access
-- **Visual Indicators** 🔴 - Clear banned status display
-- **Confirmation** ⚠️ - Requires confirmation to prevent mistakes
-
-### Ban Effects
-- **Command Block** 🛑 - Banned users cannot use any chat commands
-- **Economy Freeze** ❄️ - Coins and karma remain unchanged
-- **List Visibility** 👀 - Still visible in management for moderation
-
----
-
-## Search & Filtering 🔍
-
-### Search Features
-- **Username Search** 👤 - Find viewers by Twitch username
-- **Display Name Search** 🏷️ - Search by display names
-- **Real-time Filtering** ⚡ - Instant results as you type
-- **Case Insensitive** 🔤 - No need for exact capitalization
-
-### Sorting Options
-- **Alphabetical** 🔤 - A-Z or Z-A by username
-- **Wealth-based** 💰 - Sort by coin balance (high to low)
-- **Karma-based** ⚖️ - Sort by karma levels
-- **Toggle Direction** 🔄 - Ascending or descending order
-
----
-
-## Usage Tips 💡
-
-- **Regular Monitoring** 👀 - Check viewer activity and pawn assignments frequently
-- **Economy Balance** ⚖️ - Use mass actions to maintain fair coin distribution
-- **Role Recognition** 🎭 - Leverage color coding for quick role identification
-- **Ban Wisely** 🚫 - Reserve bans for disruptive behavior only
-- **Pawn Management** 🎮 - Clear deceased pawn assignments to free up slots
-- **Backup Regularly** 💾 - Viewer data saves automatically but keep backups
-
-💾 All changes save automatically when closing the window or making modifications.
-
----
-
-## Statistics & Analytics 📊
-
-Access comprehensive viewer statistics including:
-- **Total vs Active** 👥 - Compare registered vs currently active viewers
-- **Economy Overview** 💰 - Total coins in circulation and averages
-- **Role Distribution** 🎭 - Breakdown of moderators, VIPs, subscribers
-- **Ban Statistics** 🚫 - Number of currently banned users
-
----
-
-## Related Links 🔗
 - [Editors Overview](Editors)
 - [Pawn Queue Management](Pawn-Queue-Management)
-- [Settings Economy](SettingsEconomy)
+- [Economy Settings](SettingsEconomy)
 - [Commands](Commands)
 
-**Next**: [Command Editor](Command-Editor) ⌨️
+**Next**: [Weather Editor](Weather-Editor) 🌤️
