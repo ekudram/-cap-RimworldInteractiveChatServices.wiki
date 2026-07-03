@@ -18,6 +18,8 @@ Configure RICS to match your streaming needs:
 - **[Kick ](SettingsKick)** - BETA Testing
 - **[Economy](SettingsEnconomy)** - Currency and pricing systems
 - **[Game Events](SettingsGameEvents)** - Event frequency and customization
+- **[Rewards](SettingsRewards)** - Channel Points and Lootboxes 🎁
+- **[AI Chat Bot](SettingsAI)** - AI integration settings 🤖 (at bottom)
 
 ### 2. [Editors](Editors)
 In-game editor windows for fine-tuning your interactive experience:

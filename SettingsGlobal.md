@@ -1,105 +1,84 @@
-# Global Settings
+# Global Settings 🌐
 
 ![Global Settings Tab](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/GlobalSettingsTab.png?raw=true)
 
-The Global Settings tab contains core configuration options for the RICS mod, including debugging, command prefixes, and quick status monitoring.
+The **Global** tab controls core behavior that applies no matter which chat platform you use: logging, how fast commands can be used, what symbols trigger commands, and quick connection status.
 
 ---
 
-## 📊 Debug & Logging
+## How to Open
+
+1. Load RimWorld (main menu or in-game both work).
+2. Open **Options** → **Mod Settings**.
+3. Find and click **[CAP] Chat Interactive** or **RICS**.
+4. Switch to the **Global** tab at the top.
+
+---
+
+## Debug and Logging
 
 ### Enable Debug Logging
-- **Purpose**: Enables detailed logging for troubleshooting mod issues
-- **Default**: `Disabled`
-- **When to enable**: Only when experiencing problems or during development
-- **Effect**: Generates extensive log files in RimWorld's debug output
+- Off by default.
+- Turn this on only when something isn't working and you need detailed logs for troubleshooting or to share with the developer.
 
 ### Log All Chat Messages
-- **Purpose**: Records all chat messages from connected platforms
-- **Default**: `Enabled`
-- **Use Case**: Useful for moderation, analytics, or debugging chat interactions
-- **Storage**: Messages are saved in mod log files
+- When on, every chat message from Twitch/YouTube is written to the log.
+- Helpful for moderation review or seeing exactly what was said.
 
 ### Message Cooldown
-- **Purpose**: Prevents command spam by setting minimum time between user commands
-- **Default**: `1 second`
-- **Range**: 1-10 seconds
-- **Recommendation**: 1-3 seconds for active streams, higher for very busy chats
+- Slider from 1 to 10 seconds.
+- Sets the minimum time a viewer must wait between using commands.
+- Keeps chat from getting spammed. 1-3 seconds is good for most streams.
 
 ---
 
-## 📈 Quick Status
+## Quick Status
 
-### Connection Status
-- **Twitch**: Shows current connection state (Connected/Disconnected)
-- **YouTube**: Shows current connection state (Connected/Disconnected)
-- **Purpose**: At-a-glance view of platform connectivity
-- **Updates**: Real-time status from active connections
+Shows live connection state for your platforms:
+- **Twitch**: Connected or Disconnected
+- **YouTube**: Connected or Disconnected
+
+Useful to see if your bot is actually talking to chat while you tweak settings.
 
 ---
 
-## ⌨️ Command Prefixes
+## Command Prefixes
 
 ### Command Prefix
-- **Purpose**: The character that triggers chat commands
-- **Default**: `!`
-- **Examples**: 
-  - `!buy pistol` (default)
-  - `#buy pistol` (if changed to #)
-- **Restrictions**:
-  - Cannot start with: `/ . \\`
-  - Cannot contain spaces
-  - Single character recommended
+- The character(s) that start most commands (default: `!`).
+- Examples: `!help`, `!mypawn`, `!buy`
+- Rules:
+  - No spaces allowed.
+  - Cannot start with `/`, `.`, or `\`.
+- Change this only if `!` conflicts with another bot on your channel.
 
 ### Purchase Prefix
-- **Purpose**: Alternative shortcut for buy commands
-- **Default**: `$`
-- **Examples**:
-  - `$pistol` instead of `!buy pistol`
-  - `$medicine` instead of `!buy medicine`
-- **Same restrictions as Command Prefix**
+- A special shortcut just for buying from the store (default: `$`).
+- Lets viewers do `$pistol` instead of `!buy pistol`.
+- Same rules as the main command prefix.
+- Great for reducing `!buy` spam in busy chats.
+
+### Price List URL
+- Optional link to a webpage that lists your current store items and prices.
+- Viewers can visit it to browse before typing commands.
+- Leave blank if you don't have a public price list.
 
 ---
 
-## ⚙️ Technical Details
+## Tips
 
-### Access Location
-- **Main Menu**: Mod Settings → Configure RICS → Global Tab
-- **In-Game**: Options → Mod Settings → RICS → Global Tab
-
-### Settings Persistence
-- **Per Save Game**: Settings are saved with each colony
-- **Global Defaults**: New colonies use mod defaults
-- **Backup**: Settings included in save file backups
+- Start with defaults. Only change prefixes if you have a good reason.
+- The $ purchase prefix is popular to keep main commands clean.
+- Debug logging slows things down a bit — turn it off when not needed.
+- Prefix changes apply immediately to new messages.
 
 ---
 
-## 💡 Recommended Configuration
+## Related Settings
 
-### For New Users
+- [Twitch Integration](SettingsTwitch) — Connect your Twitch bot
+- [YouTube Integration](SettingsYouTube) — Connect YouTube chat
+- [Economy Settings](SettingsEconomy) — Coins, karma, and rewards
+- [Game Events](SettingsGameEvents) — Cooldowns and event limits
 
-* Debug Logging: Disabled
-* Log Messages: Enabled
-* Message Cooldown: 2 seconds
-* Command Prefix: !
-* Purchase Prefix: $
-
-### For Large Streams
-
-* Debug Logging: Disabled
-* Log Messages: Disabled (for performance)
-* Message Cooldown: 3-5 seconds
-* Command Prefix: !
-* Purchase Prefix: $ (encouraged to reduce !buy spam)
-
----
-
-## 🔄 Related Settings
-
-- **[Economy Settings](SettingsEconomy)** - Configure coins, karma, and rewards
-- **[Twitch Settings](SettingsTwitch)** - Platform-specific configuration
-- **[Event Settings](SettingsGameEvents)** - Cooldowns and event management
-
----
-
-**Next**: [Twitch Settings](SettingsTwitch) - Configure Twitch integration and bot connection
+**Next**: [Twitch Settings](SettingsTwitch) — Set up your Twitch connection
