@@ -61,8 +61,10 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 📋 `!commands` - List all available commands
 - 🔎 [`!lookup`](lookup-Command) - Search store items, game events, weather, or traits
 
-### 👥 [Pawn Management](Pawn-Management-Commands)
-- 👤 [!mypawn](mypawn) - Show information about your pawn
+### 👥 Pawn Management
+- 👤 [!mypawn](mypawn) - Show information about your pawn (many subcommands)
+  - `!mypawn mechs` - List mechanoids you control as a mechanitor (Biotech)
+  - `!mypawn psycasts` / `!mypawn psycast <class>` - Psycast info and VPE classes
 - 🚪 `!leave` - Release your assigned pawn
 - 💖 `!revivepawn` - Revives a pawn (selected, all, or viewers)
 - 🩹 `!healpawn` - Heals pawn injuries

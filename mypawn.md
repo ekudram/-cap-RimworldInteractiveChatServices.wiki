@@ -21,6 +21,7 @@ The `!mypawn` command provides detailed information about your assigned pawn in 
 !mypawn traits         - List personality traits and their descriptions
 !mypawn work           - Check and manage work priorities
 !mypawn weapon         - Weapon details
+!mypawn mechs          - List controlled mechanoids (Biotech)
 ```
 
 **Filter Health by Body Part:**
@@ -75,7 +76,8 @@ The `!mypawn` command provides detailed information about your assigned pawn in 
 | `traits`         | All personality traits                             | `!mypawn traits`            |
 | `work`           | Current work priorities (view & change)            | `!mypawn work`              |
 | `job` / `action` | What your pawn is currently doing                  | `!mypawn job`               |
-| `psycasts`       | All psycasts (Royalty DLC)                         | `!mypawn psycasts`          |
+| `psycasts` / `psycast` | Psycasts (Royalty + VPE class support)        | `!mypawn psycasts` or `!mypawn psycast <class>` |
+| `mechs`          | Controlled mechanoids + bandwidth info (Biotech)   | `!mypawn mechs`             |
 
 **Tip:** Click the subcommand names above to jump directly to their section.
 
@@ -268,6 +270,44 @@ Manage and check your pawn's work assignments.
 !mypawn work doctor 1          # Set doctor to highest priority
 !mypawn work cooking 2 cleaning 1   # Set multiple priorities
 ```
+
+### Psycasts (🧠 Psycasts & VPE Classes)
+
+**Shows:**
+- For Royalty: List of psycasts by level
+- For VPE: Psycaster level, Psyfocus % full, Psyfocus exp needed for next level, Heat usage
+- Class support: `!mypawn psycast <classname>` (e.g. `!mypawn psycast warlord`) lists owned abilities in that VPE path/class with " • " separators
+
+**Examples:**
+```
+!mypawn psycasts
+!mypawn psycast
+!mypawn psycast warlord
+```
+
+**Notes:**
+- VPE support requires Vanilla Psycasts Expanded + VEF.
+- Class names are matched loosely (case/punctuation insensitive).
+
+### Mechs (🤖 Mechanoids - Biotech)
+
+**Shows:**
+- Current bandwidth usage: `Bandwidth X / Y (used of total)`
+- Grouped list of controlled mechanoids by type (e.g. `2 Lifters • 1 Centurion`)
+- Max 10 types shown to keep messages short
+
+**Requirements:**
+- Biotech DLC
+- Mechlink implant (you must be a mechanitor)
+
+**Examples:**
+```
+!mypawn mechs
+```
+
+**Notes:**
+- Uses the same lists as the in-game psycast/mech UI (control groups + assigned mechs).
+- If you have no mechs: `Bandwidth X / Y (used of total) | No mechanoids controlled.`
 
 ---
 
