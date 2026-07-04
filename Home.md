@@ -37,6 +37,7 @@ In-game editor windows for fine-tuning your interactive experience:
 Complete list of chat commands organized by category.
 
 ### 4. Modders
+- **[Creating Custom Commands](Creating-Custom-Commands)** - How to make your own RimWorld mod that adds new chat commands (and buyable events) to RICS.
 - **[Custom Command Settings](Custom-Command-Settings)** - How to use the `<CustomData>` system in `ChatCommandDef` XML to expose toggles, numeric fields, headers, and gaps inside the in-game **Command Editor** for your custom or addon commands. Includes handler patterns for disabling sub-features.
 
 ---
