@@ -50,14 +50,18 @@ Your `About/About.xml` **must** declare RICS as a dependency and load after it:
 
   <modDependencies>
     <li>
-      <packageId>Captolamia.RICS.Beta</packageId>
-      <!-- Use the packageId shown in the installed RICS mod's About.xml.
-           On Steam Workshop it is usually listed as Captolamia.RICS.Beta or similar. -->
+      <packageId>Captolamia.RICS</packageId>
+      <!-- 
+         Release version (Steam): packageId is Captolamia.RICS (folder is usually "[CAP] RICS")
+         Dev/Beta version: packageId is Captolamia.RICS.Beta
+
+         Always check the actual packageId inside the installed RICS mod's About/About.xml
+      -->
     </li>
   </modDependencies>
 
   <loadAfter>
-    <li>Captolamia.RICS.Beta</li>
+    <li>Captolamia.RICS</li>
   </loadAfter>
 </ModMetaData>
 ```
