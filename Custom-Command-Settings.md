@@ -104,6 +104,39 @@ Pure vertical spacing (great for breathing room between groups). The pixel amoun
 </li>
 ```
 
+### Button (or action)
+A clickable button inside the command's custom settings. Primarily intended for "Reset to Defaults", but can be used for any action your command understands.
+
+- The dialog automatically resets all this command's CustomData values to the defaults declared in your XML.
+- It then calls `OnCustomDataButtonClicked(buttonName, settings)` on your command instance so you can perform additional reset work (clear lists, other state, etc.).
+- `name` is passed as `buttonName` so you can support multiple buttons on one command.
+
+```xml
+<li>
+  <type>Button</type>
+  <name>resetToDefaults</name>
+  <label>Reset to Defaults</label>
+  <description>Restores all custom settings for this command to the values defined in the mod XML.</description>
+</li>
+```
+
+**C# hook (put this in the class you reference from `<commandClass>`):**
+
+```csharp
+public override void OnCustomDataButtonClicked(string buttonName, CommandSettings settings)
+{
+    if (buttonName == "resetToDefaults")
+    {
+        // CustomData values have already been reset by the editor.
+        // Do extra work here if needed, e.g.:
+        // settings.AllowedRaidTypes.Clear();
+        // settings.AllowedRaidStrategies.Clear();
+    }
+}
+```
+
+Buttons only execute inside the in-game Command Editor (on the streamer's machine).
+
 ## Accessing Values in Your Code
 
 In your `ChatCommand` subclass or handler:
