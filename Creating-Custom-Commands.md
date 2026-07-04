@@ -57,7 +57,7 @@ Your `About/About.xml` **must** declare RICS as a dependency and load after it:
   </modDependencies>
 
   <loadAfter>
-    <li>Captolamia.RICS.Beta</li>
+    <li>Captolamia.RICS</li>
   </loadAfter>
 </ModMetaData>
 ```
