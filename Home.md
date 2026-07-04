@@ -36,6 +36,9 @@ In-game editor windows for fine-tuning your interactive experience:
 ### 3. [Commands](Commands)
 Complete list of chat commands organized by category.
 
+### 4. Modders
+- **[Custom Command Settings](Custom-Command-Settings.md)** - How to use the `<CustomData>` system in `ChatCommandDef` XML to expose toggles, numeric fields, headers, and gaps inside the in-game **Command Editor** for your custom or addon commands. Includes handler patterns for disabling sub-features.
+
 ---
 
 ## Getting Started
