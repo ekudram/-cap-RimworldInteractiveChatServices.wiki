@@ -40,6 +40,11 @@ Complete list of chat commands organized by category.
 - **[Creating Custom Commands](Creating-Custom-Commands)** - How to make your own RimWorld mod that adds new chat commands (and buyable events) to RICS.
 - **[Custom Command Settings](Custom-Command-Settings)** - How to use the `<CustomData>` system in `ChatCommandDef` XML to expose toggles, numeric fields, headers, and gaps inside the in-game **Command Editor** for your custom or addon commands. Includes handler patterns for disabling sub-features.
 
+### 5. For Viewers
+Guides that help chat players build stronger pawns and make better purchase / request choices (not all pages are RICS-specific):
+
+- **[Building a Good Mechanitor](Building-a-Good-Mechanitor)** - Biotech mechanitor progression by research tier (Basic → Standard → High → Ultra Mechtech), gear, implants, and mech unlocks.
+
 ---
 
 ## Getting Started
