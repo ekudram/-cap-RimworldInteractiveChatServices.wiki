@@ -44,6 +44,7 @@ Complete list of chat commands organized by category.
 Guides that help chat players build stronger pawns and make better purchase / request choices (not all pages are RICS-specific):
 
 - **[Building a Good Mechanitor](Building-a-Good-Mechanitor)** - Biotech mechanitor progression by research tier (Basic → Standard → High → Ultra Mechtech), gear, implants, and mech unlocks.
+- **[Building a Good Combat Pawn](Building-a-Good-Combat-Pawn)** - Hussar xenotype and general combat builds (melee & ranged), with **4-trait** defaults and **6-trait** RICS luxury variants.
 
 ---
 
