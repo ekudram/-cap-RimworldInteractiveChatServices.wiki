@@ -45,6 +45,11 @@ Guides that help chat players build stronger pawns and make better purchase / re
 
 - **[Building a Good Mechanitor](Building-a-Good-Mechanitor)** - Biotech mechanitor progression by research tier (Basic → Standard → High → Ultra Mechtech), gear, implants, and mech unlocks.
 - **[Building a Good Combat Pawn](Building-a-Good-Combat-Pawn)** - Hussar xenotype and general combat builds (melee & ranged), with **4-trait** defaults and **6-trait** RICS luxury variants.
+- **[Building a Good Crafter](Building-a-Good-Crafter)** - Genie xenotype, vanilla work-speed / learning traits, Crafting passions (`!passion`).
+- **[Building a Good Miner](Building-a-Good-Miner)** - Dirtmole xenotype, Undergrounder, Mining passions.
+- **[Building a Good Cook](Building-a-Good-Cook)** - Baseliner + Gourmand, food-poisoning and Cooking passions.
+- **[Building a Good Animal Handler](Building-a-Good-Animal-Handler)** - Yttakin xenotype, Handling / Animals passions.
+- **[Building a Good Researcher](Building-a-Good-Researcher)** - Genie or Too Smart Baseliner, Intellectual passions.
 
 ---
 

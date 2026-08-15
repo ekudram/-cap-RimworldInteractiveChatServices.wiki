@@ -39,7 +39,7 @@ You are not a mechanitor until a **mechlink** is installed. Common sources:
 - Cannot be **psychically deaf** (blocks mechlink)
 - Cannot be **incapable of smithing** (blocks gestating / repairing mechs)
 - Cannot be **incapable of intellectual** if they need to unlock mechtech research for the colony
-- **Crafting** skill speeds gestation and repair — prioritize Crafting passion on dedicated mechanitors
+- **Crafting** skill speeds gestation and repair — prioritize Crafting passion on dedicated mechanitors. For the shop-first version of that pawn, see [Building a Good Crafter](Building-a-Good-Crafter).
 
 ---
 
