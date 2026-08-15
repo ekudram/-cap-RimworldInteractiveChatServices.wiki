@@ -4,6 +4,14 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 
 ---
 
+## 🆕 What's New (RICS 1.46)
+
+Dedicated page for the latest command and related behavior (ingest this for the AI chatbot database):
+
+- 🩺 **[ !pawncheck + 1.46 changes](Pawncheck-Command)** — injury-only check on another viewer's pawn; `!surgery` now honors Require Research; one Mechlink per pawn.
+
+---
+
 ## 📋 Command Categories
 
 ### 👑 [Moderator Commands](Moderator-Commands)
@@ -69,9 +77,13 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 - 👤 [!mypawn](mypawn) - Show information about your pawn (many subcommands)
   - `!mypawn mechs` - List mechanoids you control as a mechanitor (Biotech)
   - `!mypawn psycasts` / `!mypawn psycast <class>` - Psycast info and VPE classes
+  - `!mypawn genes` - List genes / xenotype (`genes`, `xeno`, `xenotype`)
+  - `!mypawn family` / `friends` / `rivals` - Relationship lists (also `kin`, `kith`, `enemies`)
+- 🩺 [!pawncheck](Pawncheck-Command) - Injury-only report for **another** viewer's pawn. Usage: `!pawncheck <viewer>` *(RICS 1.46)*
 - 🚪 `!leave` - Release your assigned pawn
+- 🚁 `!rescueme` - Recover a vanished pawn (subscriber). Captured/kidnapped → world rescue site; left-behind → drop pod home. Dead pawns use `!revivepawn`
 - 💖 `!revivepawn` - Revives a pawn (selected, all, or viewers)
-- 🩹 `!healpawn` - Heals pawn injuries
+- 🩹 `!healpawn` - Heals pawn injuries (`!healpawn`, `!healpawn all`, `!healpawn <viewer>`, `!healpawn all @user`)
 - 🎨 `!dye` - Dyes your clothing
 - 🎨 `!setfavoritecolor` - Sets your pawn's favorite color
 - ❤️ [`!passion`](Passion-Command) - Place a wager to have chance to increase a passion
@@ -119,6 +131,8 @@ Most commands follow these patterns:
 * `!event psychic_soothe`
 * `!lookup item medicine`
 * `!weather thunderstorm`
+* `!pawncheck alice`
+* `!mypawn genes`
 
 ## ⚙️ Configuration Notes
 

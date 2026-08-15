@@ -69,7 +69,7 @@ Check these if you want extra features later:
 |--------------------------|------------------------------------------|---------|
 | **Enable Twitch Integration** | Check this box                        | ✅ ON |
 | **Channel Name**         | Your stream URL username                 | `captolamia` |
-| **Bot Username**         | Separate bot OR your own name            | Separate bot = cleaner chat |
+| **Bot Username**         | Separate bot OR your own name            | Separate bot = cleaner chat. **1.46:** if left blank, RICS copies **Channel Name** so connect still works. |
 | **Access Token**         | Paste from generator                     | Hidden for safety |
 | **Client ID**            | Paste from generator (right below token) | **Public & safe** |
 | **Auto-connect on startup** | Recommended                            | Saves time |

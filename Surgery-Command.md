@@ -105,7 +105,7 @@ No side or quantity needed — just say the magic words!
 - Must own a living pawn (`!pawn` first)  
 - Pawn must be in the colony  
 - Enough coins (`!bal` to check)  
-- Required research completed (for advanced implants & some biotech)  
+- Required research completed (for advanced implants & some biotech). **RICS 1.46:** when the global **Require Research** setting is on, `!surgery` blocks unresearched procedures and names the missing research. One **Mechlink** per pawn — extras are rejected.  
 - Pawn must meet procedure requirements (gender, age, not already done, etc.)
 
 | Message Example                              | Meaning                                            | What to do                     |
@@ -128,6 +128,7 @@ No side or quantity needed — just say the magic words!
 - `!buy` — Regular shop items (non-surgical)  
 - `!bal` — Check coin balance 💰  
 - `!mypawn` — View your current pawn's status  
+- [`!pawncheck`](Pawncheck-Command) — Injury-only check on another viewer's pawn  
 
 Happy cutting (and transfusing, sterilizing, aborting...)! ⚕️😈🩸  
 Questions? Yell in chat or ping the streamer~ 🩺🔪

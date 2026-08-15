@@ -22,7 +22,13 @@ The `!mypawn` command provides detailed information about your assigned pawn in 
 !mypawn work           - Check and manage work priorities
 !mypawn weapon         - Weapon details
 !mypawn mechs          - List controlled mechanoids (Biotech)
+!mypawn genes          - Xenotype and genes (Biotech)
+!mypawn family         - Family only
+!mypawn friends        - Friends (not family)
+!mypawn rivals         - Rivals / enemies
 ```
+
+**Checking another viewer's injuries:** use [`!pawncheck <viewer>`](Pawncheck-Command) (RICS 1.46). `!mypawn` is always *your* pawn.
 
 **Filter Health by Body Part:**
 ```
@@ -78,6 +84,10 @@ The `!mypawn` command provides detailed information about your assigned pawn in 
 | `job` / `action` | What your pawn is currently doing                  | `!mypawn job`               |
 | `psycasts` / `psycast` | Psycasts (Royalty + VPE class support)        | `!mypawn psycasts` or `!mypawn psycast <class>` |
 | `mechs`          | Controlled mechanoids + bandwidth info (Biotech)   | `!mypawn mechs`             |
+| `genes` / `xeno` / `xenotype` | Xenotype and genes (Biotech)              | `!mypawn genes`             |
+| `family` / `kin` | Family members only                                | `!mypawn family`            |
+| `friends` / `kith` | Friends (family excluded)                        | `!mypawn friends`           |
+| `rivals` / `enemies` / `adversaries` | Rivals                         | `!mypawn rivals`            |
 
 **Tip:** Click the subcommand names above to jump directly to their section.
 
@@ -194,6 +204,21 @@ View and understand your pawn's social network.
 ```
 !mypawn relations
 !mypawn relations [viewer-name]
+!mypawn family
+!mypawn friends
+!mypawn rivals
+```
+
+Aliases: `kin` → family; `kith` / `friend` → friends; `rival` / `enemies` / `adversaries` / `adversary` → rivals. Family members are excluded from the friends and rivals lists.
+
+### Genes (`🧬 genes`)
+
+**Shows:** the pawn's xenotype and gene list (Biotech).
+
+**Aliases:** `genes`, `xeno`, `xenotype`
+
+```
+!mypawn genes
 ```
 
 ### Skills (🎯 Abilities)
@@ -317,6 +342,7 @@ Manage and check your pawn's work assignments.
 - Use `!mypawn body` regularly to catch injuries before they become serious
 - Check `!mypawn health` after battles to assess functionality loss
 - Filter by body part when focusing on specific injuries
+- To inspect **another viewer** after a fight, use [`!pawncheck <viewer>`](Pawncheck-Command) instead of `!mypawn`
 
 ### Equipment Management
 - Review `!mypawn gear` before missions to ensure proper equipment
@@ -341,6 +367,7 @@ Manage and check your pawn's work assignments.
 ---
 
 ## Related Links
+- [Pawncheck Command](Pawncheck-Command) - Injury-only check on **another** viewer's pawn (RICS 1.46)
 - [Surgery Command](Surgery-Command) - Modify your pawn's body and implants
 - [Pawn Assignment](Pawn-Assignment) - How to get and manage your assigned pawn
 - [Viewer System](Viewer-System) - Understanding the viewer-pawn relationship system
