@@ -36,8 +36,6 @@ In-game editor windows for fine-tuning your interactive experience:
 ### 3. [Commands](Commands)
 Complete list of chat commands organized by category.
 
-**Latest (RICS 1.46):** [!pawncheck](Pawncheck-Command) — injury-only report for another viewer's pawn, plus 1.46 surgery / Mechlink notes. Use this page when updating the AI chatbot knowledge database.
-
 ### 4. Modders
 - **[Creating Custom Commands](Creating-Custom-Commands)** - How to make your own RimWorld mod that adds new chat commands (and buyable events) to RICS.
 - **[Custom Command Settings](Custom-Command-Settings)** - How to use the `<CustomData>` system in `ChatCommandDef` XML to expose toggles, numeric fields, headers, and gaps inside the in-game **Command Editor** for your custom or addon commands. Includes handler patterns for disabling sub-features.
