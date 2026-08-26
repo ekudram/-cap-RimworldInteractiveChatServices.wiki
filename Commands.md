@@ -40,7 +40,7 @@ Dedicated page for the latest command and related behavior (ingest this for the 
 ### 🛒 [Purchase Commands](Purchase-Commands)
 - 💲 `!pricecheck` - Get the exact price of an item
 - 🛍️ `!buy` - Purchase items or pawns from the store
-- 👤 [!pawn](Pawn-Purchase-Command) - Purchase a Pawn and join the Colony
+- 👤 [!pawn](Pawn-Purchase-Command) - Purchase a pawn (`!pawn` buys if only one race is enabled, otherwise lists races)
 - 🧬 `!races` - List all available races  <- RICS 1.37
 - 🧪 `!xenotype` - List all available xenotypes for a race (`!xenotype <race>`) <- RICS 1.37
 - ⚡ `!use` - Use an item immediately

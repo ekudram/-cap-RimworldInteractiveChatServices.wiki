@@ -8,6 +8,8 @@ The `!pawn` command allows viewers to purchase and customize their own colonist 
 
 ### Basic Pawn Purchase:
 ```bash
+!pawn                        # One enabled race: buy it (random age/gender, Baseliner or enabled xenotype)
+                             # Several races: list the first 8 with prices (same look as !races)
 !pawn human                  # Buy basic human pawn
 !pawn human hussar          # Human with hussar xenotype
 !pawn human female          # Female human pawn
@@ -25,16 +27,21 @@ The `!pawn` command allows viewers to purchase and customize their own colonist 
 
 ### Full Syntax:
 ```bash
-!pawn <race> [xenotype] [gender] [age]
+!pawn [race] [xenotype] [gender] [age]
 ```
+
+### Bare `!pawn` (no race)
+- **One enabled race** (typical vanilla Human-only colony): buys that race. Xenotype is Baseliner if enabled, otherwise the only enabled xenotype, otherwise a random enabled xenotype. Age is random inside that race's min/max. Gender is random among genders allowed in race settings.
+- **Several enabled races**: lists the first 8 unlocked races and prices in the same format as `!races`. Does not list xenotypes — use `!xenotypes [race]`. Then buy with `!pawn <race>`.
+- **Already have a pawn**: tells you that instead of buying or listing.
 
 ### Parameter Details:
 | Parameter | Options | Default | Description |
 |-----------|---------|---------|-------------|
-| `race` | human, [custom races] | Required | The pawn's race/species |
-| `xenotype` | baseliner, hussar, genie, etc. | baseliner | Genetic type (Biotech DLC) |
-| `gender` | male, female, random | random | Pawn's gender |
-| `age` | 16-80, random | random | Biological age in years |
+| `race` | human, [custom races] | Optional if only one race is enabled; otherwise required | The pawn's race/species |
+| `xenotype` | baseliner, hussar, genie, etc. | baseliner (or random enabled if Baseliner is off) | Genetic type (Biotech DLC) |
+| `gender` | male, female, random | random | Pawn's gender (honors race settings) |
+| `age` | race min–max, random | random | Biological age in years |
 
 ---
 
@@ -75,6 +82,7 @@ The `!pawn` command allows viewers to purchase and customize their own colonist 
 
 ### Example Calculations:
 ```bash
+!pawn                        # same price as the only enabled race (or a race list if several)
 !pawn human                  # 2,000¢ (base human)
 !pawn human hussar          # 4,000¢ (2,000 × 2.0)
 !pawn human genie female 25 # 3,600¢ (2,000 × 1.8)
