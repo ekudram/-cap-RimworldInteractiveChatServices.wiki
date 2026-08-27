@@ -3,7 +3,7 @@
 ![RICS Logo](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/Title.jpg?text=RICS)
 
 ## Introduction
-Welcome to the official wiki for **Rimworld Interactive Chat Services (RICS)**, a comprehensive mod that allows Twitch and YouTube viewers to interact with your RimWorld game in real-time. With RICS, your chat can purchase items, trigger events, manage pawns, and much more, creating an engaging interactive streaming experience.
+Welcome to the official wiki for **Rimworld Interactive Chat Services (RICS)**, a comprehensive mod that allows Twitch, YouTube, and Kick viewers to interact with your RimWorld game in real-time. With RICS, your chat can purchase items, trigger events, manage pawns, and much more, creating an engaging interactive streaming experience.
 
 ---
 
@@ -15,7 +15,7 @@ Configure RICS to match your streaming needs:
 - **[Global](SettingsGlobal)** - Core mod settings
 - **[Twitch](SettingsTwitch)** - Twitch integration configuration  
 - **[YouTube](SettingsYouTube)** - YouTube integration (OAuth currently disabled)
-- **[Kick ](SettingsKick)** - BETA Testing
+- **[Kick](SettingsKick)** - Kick.com chat (read + send)
 - **[Economy](SettingsEnconomy)** - Currency and pricing systems
 - **[Game Events](SettingsGameEvents)** - Event frequency and customization
 - **[Rewards](SettingsRewards)** - Channel Points and Lootboxes 🎁

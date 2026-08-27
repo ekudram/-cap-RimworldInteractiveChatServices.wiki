@@ -51,10 +51,11 @@ Channel Points and Lootbox configuration
 - **Channel Points Rewards** - Table for redemptions → coins (UUID, auto-open, enabled)
 - **Loot Box Settings** - Coin range, daily free boxes, welcome message, force open
 
-### 🥊 [Kick Integration](SettingsKick) 
-*🔜 Coming Soon - Kick.com streaming platform support*
-- Kick.com chat integration settings
-- Authentication and channel configuration
+### 🥊 [Kick Integration](SettingsKick)
+Kick.com chat: read + send (Authorize Kick required to reply)
+- **Kick Developer app** — 2FA, redirect `http://localhost:17890/kick/callback`, scopes
+- **RICS Kick tab** — channel slug, Client ID, Paste Client Secret
+- **Authorize Kick** then **Connect** while live — see [Kick Settings](SettingsKick)
 
 ### 🤖 [AI Chat Bot](SettingsAI)
 AI integration settings (at bottom)
