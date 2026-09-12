@@ -18,6 +18,7 @@ Viewers earn coins automatically while watching (when "active").
 
 ### Starting Coins
 - Coins a new viewer starts with. Default around 100.
+- Maximum **100,000** (RICS 1.49; was 10,000).
 - Higher values let viewers buy right away.
 
 ### Base Coin Reward
@@ -48,6 +49,7 @@ Karma is a hidden score that goes up or down based on viewer actions. Many featu
 
 Stops karma from staying maxed forever (prevents store abuse with high-karma bonuses).
 
+- **Default decay rate is 0** (RICS 1.49) — karma does not tick down unless you turn decay on.
 - **Decay Rate (% per interval)**: How much % of karma is lost each tick.
 - **Decay Interval (minutes)**: How often decay checks run.
 - **Minimum Decay Amount**: Smallest amount that can be removed per tick.

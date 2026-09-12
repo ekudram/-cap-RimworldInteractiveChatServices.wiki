@@ -22,6 +22,7 @@ The left side of the window shows a list of everyone who has used your stream.
   - Gold = VIPs
   - Blue = Subscribers
   - Red text = Banned users
+  - Amber = RICS timeout (commands ignored until the wall-clock time ends; remaining time is shown)
 
 Click any name in the list to bring up their details on the right side.
 
@@ -42,8 +43,9 @@ When you select someone, the right panel shows what you can do:
 - Changes happen immediately.
 
 ### Ban or Unban
-- Ban a viewer if they’re causing problems — they won’t be able to use most commands anymore.
-- You can unban them anytime the same way.
+- Ban a viewer if they’re causing problems — they won’t be able to use most commands anymore. This is **RICS-only** (same idea as `!rban`); it does not ban them on Twitch, Kick, or YouTube.
+- You can unban them anytime the same way. **Unban also clears a RICS timeout.**
+- Timed-out viewers show **amber** with remaining wall-clock time.
 - Banned users still appear in the list so you can manage them.
 
 ### Extra Info

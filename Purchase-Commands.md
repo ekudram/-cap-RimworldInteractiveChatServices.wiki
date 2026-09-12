@@ -53,10 +53,13 @@ Purchase commands allow viewers to buy items, equipment, and services for their 
 
 [Pawn Purchase Details](Pawn-Purchase-Command)
 
-**Usage:** `!pawn <race> [xenotype] [gender] [age]`
+**Usage:** `!pawn [race] [xenotype] [gender] [age]`
+
+Bare `!pawn` (no race): if **only one race is enabled**, buys that race (random age/gender, Baseliner or an enabled xenotype). If **several races** are enabled, lists the first 8 with prices (same as `!races`).
 
 **Examples:**
 ```bash
+!pawn                        # Buy if only one race is on; otherwise list races
 !pawn human                  # Basic human pawn
 !pawn human hussar          # Hussar xenotype
 !pawn human female          # Female pawn

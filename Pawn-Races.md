@@ -34,8 +34,10 @@ Also in Mod Settings → RICS → Game Events & Cooldowns.
 When you click a race you can:
 - Turn it **Enabled** or off.
 - Change the **Base Price** (how many coins it costs).
-- For Biotech: turn individual **Xenotypes** on or off and adjust their price multiplier.
+- For Biotech: turn individual **Xenotypes** on or off and adjust their price.
 - Set **Minimum Age** and **Maximum Age** for pawns of this race.
+
+**Pricing with Biotech (RICS 1.49):** If Biotech is **on**, chat pays the **xenotype row** — Human Baseliner costs the same as Human. If Biotech is **off**, purchases use **Base Price** only (old xenotype prices in the save are ignored).
 
 ---
 

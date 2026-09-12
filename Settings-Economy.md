@@ -11,7 +11,7 @@ The Economy Settings tab configures the virtual currency system used by viewers 
 ### Starting Coins
 - **Purpose**: Initial coin balance for new viewers
 - **Default**: `100`
-- **Range**: 0 - 10,000
+- **Range**: 0 - 100,000
 - **Recommendation**: 50-200 for balanced start
 
 ### Base Coin Reward
@@ -59,6 +59,9 @@ The Economy Settings tab configures the virtual currency system used by viewers 
 - **Default**: `200`
 - **Range**: 0 - 10,000
 - **Effect**: Caps how positive karma can get
+
+### Karma Decay
+- **Default**: `0` (off). Karma does not decay over time unless you raise the rate (RICS 1.49).
 
 ### Active Viewer Minutes
 - **Purpose**: Time required to be considered "active" for coin rewards

@@ -4,11 +4,12 @@ Welcome to the complete command reference for the RICS mod! This index organizes
 
 ---
 
-## 🆕 What's New (RICS 1.46)
+## 🆕 What's New (RICS 1.50)
 
-Dedicated page for the latest command and related behavior (ingest this for the AI chatbot database):
-
-- 🩺 **[ !pawncheck + 1.46 changes](Pawncheck-Command)** — injury-only check on another viewer's pawn; `!surgery` now honors Require Research; one Mechlink per pawn.
+- 🚫 **RICS-only moderation** — `!rban` / `!runban` / `!rto` silence a viewer inside RICS only (not Twitch/Kick/YouTube). Default timeout is 5 minutes, wall clock.
+- 👤 **Bare `!pawn`** — if only one race is enabled (typical Human colony), `!pawn` buys that race. Several races: lists the first 8 with prices (same as `!races`).
+- 💰 **Economy defaults** — starting coins can go up to **100,000**. Karma decay defaults to **0** (off unless you turn it on).
+- 🩺 Still available: [`!pawncheck`](Pawncheck-Command) (RICS 1.46).
 
 ---
 
@@ -18,10 +19,13 @@ Dedicated page for the latest command and related behavior (ingest this for the 
 *`(Moderator/Admin permissions required)`*
 - 🪙 `!givecoins` - Give coins to a viewer
 - ⚖️ `!setkarma` - Set karma for a viewer
-- 🔄 `!togglestore` - Toggle purchases on/off
+- 🔄 `!togglestore` - Toggle store-related commands on/off (`!togglestore`, `on`, `off`)
 - 🔧 `!fixallpawns` - Fix all pawns
 - 🧹 `!cleanlootboxes` - Cleans up Lootboxes. Usage: `!cleanlootboxes [dry|dryrun, all, orphans]` (dry/dryrun returns count only; orphans fixes lootboxes with no viewer)
 - 🧼 `!cleanviewers` - Clean viewer database. Usage: `!cleanviewers [dry|noplat|all]` (noplat clears users with no platform ID; safe operation)
+- 🚫 `!rban` - Permanent RICS-only ban (commands ignored; not a Twitch/Kick/YouTube ban). Aliases: `!ricsban`
+- ✅ `!runban` - Clear a RICS ban and timeout. Aliases: `!ricsunban`
+- ⏳ `!rto` - RICS-only timeout (wall clock, default 5 minutes). Usage: `!rto user [duration]` e.g. `!rto bob 10` or `!rto bob 10m`. Aliases: `!ricstimout`, `!rtimeout`
 
 ### 💰 [Economy Commands](Economy-Commands)
 - 💳 `!bal` - Check your coin balance
