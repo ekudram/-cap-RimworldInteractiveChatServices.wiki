@@ -2,82 +2,71 @@
 
 ![YouTube Settings Tab](https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/WikiPictures/YouTubeSettingsTab.png?raw=true)
 
-The YouTube tab lets you connect RICS to your YouTube Live chat so viewers can use commands there too.
+The YouTube tab connects RICS to **your** YouTube Live chat so viewers can run the same commands as Twitch/Kick.
 
-> **Note**: Full sending/reply features may be limited until Google API verification is complete. Read-only (seeing chat) works with just an API Key + Channel ID.
+**Read-only is the supported mode.** RICS reads chat with an API key. Sending replies in YouTube chat needs OAuth and Google verification; that UI is not on this tab right now.
+
+**Guides (do these on Google Cloud, then come back here):**
+
+- **[YouTube Data API Setup](YouTube-API-Setup)** — project, enable API, create key, Channel ID, paste into RICS
+- **[YouTube API Quota](YouTube-API-Quota)** — 10,000 units/day default and how to apply for more
 
 ---
 
 ## How to Open
 
-1. Options → Mod Settings → RICS → **YouTube** tab
+Options → Mod Settings → RICS → **YouTube** tab
 
 ---
 
-## Basic Setup (Read-Only Chat)
-
-This is the easiest mode and currently the most reliable.
+## On this tab
 
 1. Check **Enable YouTube Integration**
-2. Enter your **Channel ID** (starts with `UC...`)
-   - Click **Find ID** button for a helper tool
-3. Click **Get Key** (or Paste) for your **API Key**
-   - Follow the dialog: Google Cloud Console → enable YouTube Data API v3 → create API Key
-4. Paste the key
-5. Click **Connect (Read-Only)**
+2. **Channel ID** — `UC…` (use **Find ID** if you need a helper)
+3. **API Key** — **Get Key** opens Google Cloud; **Paste** copies from clipboard (field stays masked)
+4. Go **live** on YouTube with chat on
+5. **Connect (Read-Only)**
 
-Once connected, RICS can read chat messages from your YouTube live stream.
+You need Channel ID + API Key or Connect stays gray.
 
 ---
 
-## Key Options
+## Fields
 
 ### Enable YouTube Integration
-- Master switch for the whole tab.
+Master switch for this tab.
 
 ### Channel ID
-- Your unique channel identifier (not your display name).
-- Always starts with "UC".
-- Use the Find ID button or commentpicker.com tool.
+Your channel identifier, always `UC` + 22 characters. Not `@handle`. Prefer this over a display name so RICS does not burn `search.list` quota.
 
 ### API Key
-- Required to read chat.
-- Paste or Get from Google Cloud Console.
-- Shown masked for safety.
+YouTube Data API v3 key for **reading** chat. Never show the full key on stream.
 
-### Connection Buttons
-- **Connect (Read-Only)**: See viewer messages.
-- **Disconnect**: Stop the connection.
-- Status shows Connected (green) or Disconnected (red).
-- When connected, shows Mode: Read-Only (or Read+Write if OAuth is set up).
+### Connection
+- **Connect (Read-Only)** / **Disconnect**
+- Status: Connected (green) or Disconnected (red)
+- Mode: Read-Only (yellow) until send/OAuth exists
 
-### API Quota Usage
-- Shows how much of your Google API quota you've used.
-- Progress bar + warning if high (>80%).
-- Keep an eye on it during long streams.
-
----
-
-## Advanced / Future
-
-- Read+Write mode (sending messages from RICS) requires additional OAuth setup in Google Cloud and may need app verification.
-- Currently the mod focuses on read access.
+### API Quota Usage (while connected)
+Local estimate vs 10,000 units. Green / yellow (≥80%) / red (≥95%). RICS slows then stops polling near the cap. Real numbers: Google Cloud **Quotas**. Full explanation: [YouTube API Quota](YouTube-API-Quota).
 
 ---
 
 ## Tips
 
-- If you can't connect: make sure Channel ID and API Key are filled.
-- The "Get Key" button opens the right Google page with instructions.
-- Quota resets daily — high usage? Lower chat polling or check your Google project limits.
-- YouTube integration is separate from Twitch; you can run both.
+- YouTube is separate from Twitch and Kick; you can run more than one.
+- Must be **live** — offline channels have no live chat ID.
+- Quota resets **midnight Pacific**.
+- If Connect fails, follow [API Setup troubleshooting](YouTube-API-Setup#troubleshooting).
 
 ---
 
 ## Related
 
+- [YouTube API Setup](YouTube-API-Setup)
+- [YouTube API Quota](YouTube-API-Quota)
 - [Global Settings](SettingsGlobal)
 - [Twitch Settings](SettingsTwitch)
-- [Economy Settings](SettingsEconomy)
+- [Kick Settings](SettingsKick)
 
-**Next**: [Economy Settings](SettingsEconomy) — Set viewer coin earnings and karma
+**Next**: [Economy Settings](SettingsEconomy)

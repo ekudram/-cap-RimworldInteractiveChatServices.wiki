@@ -23,12 +23,11 @@ Configure Twitch chat connectivity
 - **Twitch Raids** - Auto-join settings with min raiders and delay
 
 ### ▶️ [YouTube Integration](SettingsYouTube)
-Configure YouTube Live chat connectivity  
-*🚫 Read-only works; full send/reply may require Google verification*
-- **Channel ID** - Your UC... identifier (Find ID helper)
-- **API Key** - For reading chat (Get/Paste from Google Cloud Console)
-- **Connect (Read-Only)** - See messages from live chat
-- **API Quota** - Usage bar when connected
+Configure YouTube Live chat (read-only)
+- **Channel ID** - `UC...` (Find ID helper)
+- **API Key** - YouTube Data API v3 ([full setup guide](YouTube-API-Setup))
+- **Connect (Read-Only)** - Requires an active live stream
+- **API Quota** - 10,000 units/day default ([quota & how to apply for more](YouTube-API-Quota))
 
 ### 💰 [Economy Settings](SettingsEconomy)
 Currency systems and viewer rewards
