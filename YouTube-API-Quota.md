@@ -104,7 +104,22 @@ Fill the form **truthfully**. This is a template for a **personal** project that
 | **How much to ask for** | Ask for a round number you can justify, e.g. **50,000** or **100,000** units/day, based on hours live × poll rate. Do not ask for millions with no math. |
 | **User data** | Chat is processed on my PC to run game commands. I do not sell YouTube data. I do not build a public YouTube search engine. |
 | **API client** | Installed RimWorld mod, not a website. API key restricted to YouTube Data API v3. |
+| **Links to project / source code** | If the form asks for links, paste the GitHub repo. If it allows a second (or “source code”) link, add `YouTubeChatService.cs` — that is where YouTube messages are read, sorted, and handed to the command processor. |
 | **Screenshots** | RICS YouTube tab, a live stream with chat commands, Cloud Console quotas page. |
+
+**If the form asks for project / website / source-code links, use these:**
+
+Open source helps the audit: reviewers can see RICS only polls **your** live chat and forwards lines to the in-game command processor.
+
+1. **GitHub repository (always):**  
+   https://github.com/ekudram/-cap-RimworldInteractiveChatServices
+
+2. **`YouTubeChatService.cs` (if you can add another link):**  
+   https://github.com/ekudram/-cap-RimworldInteractiveChatServices/blob/master/%5BCAP%5D%20Chat%20Interactive/Services/YouTubeChatService.cs  
+
+   This file is the main YouTube integration: it finds the live chat, polls messages, and sends them into RICS’s command processor.
+
+Optional extra: setup wiki — https://github.com/ekudram/-cap-RimworldInteractiveChatServices/wiki/YouTube-API-Setup
 
 Do not claim RICS is a Google-verified public API product. Do not paste other people’s keys. Do not say you need `search.list` at huge volume if you already use a `UC` Channel ID.
 
