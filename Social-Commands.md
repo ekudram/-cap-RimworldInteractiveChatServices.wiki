@@ -8,55 +8,65 @@ The social interaction commands allow viewers to make their assigned pawns inter
 **Basic Social Interactions:**
 - `!chitchat` - 💬 Casual conversation (10¢)
 - `!deeptalk` - 🗣️ Meaningful discussion (15¢)
-- `!insult` - 😠 Insult another colonist (5¢ + 5 karma)
-- `!flirt` - 😘 Romantic advance (20¢)
-- `!marry` - 💍 Marriage proposal (50¢ + 10 karma)
+- `!insult` - 😠 Insult another colonist (5¢, always spends karma)
+- `!flirt` - 😘 Romantic advance (20¢, karma if refused or unwelcome)
+- `!marry` - 💍 Marriage proposal (50¢, karma if refused or unwelcome)
 
 **Advanced Interactions:**
-- `!buildrapport` - 🤝 Build friendship (25¢)
-- `!convert` - ⛪ Ideology conversion (30¢ + 15 karma) *Requires Ideology DLC*
+- `!buildrapport` - 🤝 Build friendship (25¢) *Requires Ideology DLC*
+- `!convert` - ⛪ Ideology conversion (30¢, always spends karma) *Requires Ideology DLC*
 - `!reassure` - 🛡️ Comfort another (12¢) *Requires Ideology DLC*
-- `!nuzzle` - 🐾 Animal affection (8¢)
-- `!animalchat` - 🐶 Talk to animals (10¢)
+- `!nuzzle` - 🐾 Nuzzle a colony animal (8¢)
+- `!animalchat` - 🐶 Talk to a colony animal (10¢)
 
 ---
 ## 👥 How Social Interactions Work
 
 ### 🎭 Command Syntax
 ```
-!command [@username|pawn_name|random]
+!command [@username|pawn_name]
+!nuzzle [animal_name]
+!animalchat [animal_name]
 ```
 
 **Targeting Examples:**
-- `!chitchat` - 💬 Talk to random colonist
-- `!flirt @streamer` - 😘 Flirt with streamer's pawn
-- `!insult Sarah` - 😠 Insult colonist named Sarah
-- `!deeptalk random` - 🗣️ Deep talk with random colonist
+- `!chitchat` - 💬 No name: spouse, lover, or fiancé if one is here, otherwise a colonist
+- `!flirt @streamer` - 😘 Flirt with that viewer's pawn
+- `!insult Sarah` - 😠 Insult the colonist named Sarah
+- `!nuzzle` - 🐾 No name: bonded animal if one is here, otherwise a colony animal
+- `!animalchat Bear` - 🐶 Talk to the animal named Bear
+
+The word `random` is not a special target. It looks for a pawn or animal with that name.
 
 ### ⚡ Automatic Targeting
-- **No target specified** - Random colonist chosen automatically
-- **Username targeting** - Use @username to target specific viewers' pawns
-- **Colonist names** - Use pawn names for precise targeting
-- **Availability check** - Only living, conscious colonists can interact
+- **No name** — Human commands prefer a romantic partner, then any colonist. Animal commands prefer a bonded animal, then any colony animal
+- **Username** — `@username` targets that viewer's pawn (human commands)
+- **Colonist or animal name** — Human commands accept a colonist name. `!nuzzle` and `!animalchat` accept an animal name only
+- **Availability** — The two pawns have to be able to interact right now
 
 ---
 ## 💰 Cost & Karma System
 
 ### 🪙 Interaction Costs
-| Interaction | Coin Cost | Karma Cost | Type |
-|-------------|-----------|------------|------|
-| 😠 Insult | 5¢ | 5 karma | Negative |
-| 💬 Chitchat | 10¢ | 0 | Positive |
-| 🗣️ Deep Talk | 15¢ | 0 | Positive |
-| 😘 Flirt | 20¢ | 0 | Positive |
-| 🤝 Build Rapport | 25¢ | 0 | Positive |
-| ⛪ Convert | 30¢ | 15 karma | Special |
-| 💍 Marry | 50¢ | 10 karma | Special |
+| Interaction | Coins | Karma | Needs |
+|-------------|-------|-------|-------|
+| 😠 Insult | 5 | Always. Base 10, higher when the target is in a bad mood | — |
+| 💬 Chitchat | 10 | None | — |
+| 🗣️ Deep Talk | 15 | None | — |
+| 😘 Flirt | 20 | Base 8 when the flirt is refused or unwelcome | — |
+| 🐾 Nuzzle | 8 | None | A colony animal |
+| 🐶 Animal Chat | 10 | None | A colony animal |
+| 🤗 Reassure | 12 | None | Ideology |
+| 🤝 Build Rapport | 25 | None | Ideology |
+| ⛪ Convert | 30 | Always. Base 12, higher when the target is in a bad mood | Ideology |
+| 💍 Marry | 50 | Base 12 when the proposal is refused or unwelcome | — |
 
-### ⚠️ Negative Interaction Requirements
-- **Karma check** - Must have sufficient karma for negative actions
-- **Social consequences** - Insults damage relationships
-- **Strategic use** - Use sparingly for dramatic effect
+Social karma can be turned off in mod settings. A hit that would drop the viewer under the karma floor is refused. There is no separate "you must already have 5 / 10 / 15 karma" check.
+
+### ⚠️ Rough social actions
+- Insults and conversion always spend karma when they go through
+- A refused flirt or marriage proposal still spends karma
+- Insults damage relationships
 
 ---
 ## 🎮 Strategic Usage

@@ -1,15 +1,18 @@
 ### 👑 [Moderator Commands](Moderator-Commands)
 *`(Moderator/Admin permissions required)`*
 
-- 🪙 `!givecoins` - Give coins to a viewer
-- 🎁 `!giftcoins` - Gift coins from one viewer to another *(currently disabled)*
-- ⚖️ `!setkarma` - Set karma for a viewer
-- 🔄 `!togglestore` - Toggle store-related commands on/off (`backpack`, `wear`, `equip`, `use`, traits, `pawn`, `surgery`, events, `weather`, `militaryaid`, `raid`, `revivepawn`, `healpawn`, `passion`). Usage: `!togglestore` (toggle), `!togglestore on`, `!togglestore off`
-- 🔧 `!fixallpawns` - Fix all pawns
-- 🧹 `!cleanlootboxes` - Clean lootboxes. Usage: `!cleanlootboxes [dry|dryrun|all|orphans]` (`dry`/`dryrun` count only; `orphans` removes lootboxes with no viewer; `all` deletes every lootbox)
-- 🧼 `!cleanviewers` - Clean viewer database. Usage: `!cleanviewers [dry|noplat|all]` (`noplat` / `plat` / `platform` removes users with no platform ID; `dry` is count-only)
-- 🚫 `!rban user` — Permanent RICS-only silence (commands ignored; coin ticks skipped). Does **not** ban on Twitch/Kick/YouTube. Aliases: `!ricsban`
-- ✅ `!runban user` — Clear RICS ban **and** timeout. Aliases: `!ricsunban`
-- ⏳ `!rto user [duration]` — Timed RICS silence on **wall clock** (not game ticks). Default **5 minutes**. Examples: `!rto bob 10`, `!rto bob 10m`. Aliases: `!ricstimout`, `!rtimeout`. Masie / the AI bot must never use these.
+- 🪙 `!givecoins` — Give coins. `!givecoins <viewer> <amount>`, `!givecoins all <amount>`, or `!givecoins <amount>` (amount alone goes to every viewer)
+- ☯️ `!givekarma` — Give karma the same way. `!givekarma <viewer> <amount>`, `!givekarma all <amount>`, or `!givekarma <amount>`
+- ⚖️ `!setkarma <viewer> <amount>` — Set that viewer's karma to a number
+- 🔄 `!togglestore` — Turn these purchase commands on or off together: backpack, wear, equip, use, addtrait, removetrait, replacetrait, settraits, pawn, surgery, event, weather, militaryaid, raid, revivepawn, healpawn, passion. `!togglestore` flips the switch. `on` / `enable` / `1` / `true` turns them on. `off` / `disable` / `0` / `false` turns them off
+- 🔧 `!fixallpawns` — Repair pawn assignments
+- 🧹 `!cleanlootboxes` — No argument, or `orphans`, deletes lootbox rows whose name is not a current viewer. `dry` or `dryrun` only counts those rows. `all confirm` wipes every lootbox record. `all` by itself does not wipe
+- 🧼 `!cleanviewers` — No argument uses `noplat`: removes viewers with no platform id. Also accepts `noplatform`. Skips anyone with more than 5 coins, any karma, or an assigned pawn. `dry` or `dryrun` only counts. `all really` wipes every viewer. `plat` and `platform` are not accepted
+- 🏷️ `!setalias <command> [alias|clear]` — One extra chat name for a command. Example: `!setalias raid r` so `!r` runs raid. `!setalias raid` shows the current alias. `clear`, `none`, `remove`, or `-` removes it. Alias is 2–16 letters or numbers, with no `!`, and it cannot be another command's name. This does not rename the command
+- 🚫 `!rban user` — Permanent RICS-only silence (commands ignored; coin ticks skipped). Does **not** ban on Twitch/Kick/YouTube. Alias: `!ricsban`
+- ✅ `!runban user` — Clear a RICS ban **and** timeout. Alias: `!ricsunban`
+- ⏳ `!rto user [duration]` — Timed RICS silence on **wall clock** (not game ticks). Default **5 minutes**. Examples: `!rto bob 10`, `!rto bob 10m`. Aliases: `!ricstimout`, `!rtimeout`
+
+Masie / the AI bot must never use moderator commands. `!giftcoins` is a viewer command and it is turned off in the command list.
 
 Return to [Commands](Commands)

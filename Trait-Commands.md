@@ -12,7 +12,7 @@ Trait commands allow viewers to customize their pawns by adding, removing, and m
 !addtrait Jogger          # Add trait to your pawn
 !removetrait Lazy         # Remove trait from pawn
 !replacetrait Greedy Kind # Replace one trait with another
-!traits                   # List all available traits
+!lookup trait Tough       # Search buyable traits by name
 ```
 
 ### Examples for Common Traits:
@@ -99,10 +99,12 @@ Trait commands allow viewers to customize their pawns by adding, removing, and m
 ✅ Replaced trait 'Greedy' with 'Kind' on PawnName for 2000 coins!
 ```
 
-### 📜 `!traits` - List Available Traits
-**Usage:** `!traits`
+### 🔎 Finding a trait
 
-Shows all traits available for purchase, organized by mod source.
+There is no `!traits` chat command. The list class exists in code, and it is not in the command list, so chat cannot run it.
+
+- `!trait <name>` — price to add, price to remove, and the trait text
+- `!lookup trait <name>` — search buyable traits
 
 ---
 

@@ -85,7 +85,7 @@ At the very bottom of the window you'll see backup buttons (same as the Store Ed
 - If a trait has many conflicts with others, you might want to price it lower.
 - Test changes in a new colony before using them on your main stream save.
 
-**Note**: Viewers use commands like `!addtrait`, `!removetrait`, and `!replacetrait` (and `!traits` to list them). The prices and availability you set here directly control what they can do.
+**Note**: Viewers use `!addtrait`, `!removetrait`, `!replacetrait`, and `!settraits`. They look one up with `!trait` or `!lookup trait`. There is no `!traits` command. The prices and availability you set here control what they can buy.
 
 ---
 

@@ -6,17 +6,29 @@
 
 ## 🎯 Command Syntax
 
-**General / All-categories search** (no category needed):
+**General / all-categories search** (no category needed):
+
+```
 !lookup <search term>
-text**Category-specific search**:
+```
+
+**Category-specific search**:
+
+```
 !lookup <category> <search term>
-text**List all in a category** (currently only race supported):
+```
+
+**List races** (the only category that lists with no search word):
+
+```
 !lookup race
-text**Examples**:
+```
+
+**Examples**:
 - `!lookup knife` → searches **all** categories for "knife"
 - `!lookup item knife` → only items matching "knife"
 - `!lookup race nyaron` → race info + available xenotypes
-- `!lookup race` → **full list** of all enabled races with costs
+- `!lookup race` → enabled races and prices, up to 15
 - `!lookup event raid` → events like raids
 - `!lookup weather toxic` → toxic fallout, etc.
 

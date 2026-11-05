@@ -26,6 +26,10 @@ The `!mypawn` command provides detailed information about your assigned pawn in 
 !mypawn family         - Family only
 !mypawn friends        - Friends (not family)
 !mypawn rivals         - Rivals / enemies
+!mypawn owned          - Weapons and clothes this pawn owns
+!mypawn owned weapons  - Owned weapons only
+!mypawn owned armor    - Owned apparel only
+!mypawn disown 2       - Give up item 2 from the owned list
 ```
 
 **Checking another viewer's injuries:** use [`!pawncheck <viewer>`](Pawncheck-Command) (RICS 1.46). `!mypawn` is always *your* pawn.
@@ -88,6 +92,8 @@ The `!mypawn` command provides detailed information about your assigned pawn in 
 | `family` / `kin` | Family members only                                | `!mypawn family`            |
 | `friends` / `kith` | Friends (family excluded)                        | `!mypawn friends`           |
 | `rivals` / `enemies` / `adversaries` | Rivals                         | `!mypawn rivals`            |
+| `owned` / `own` | Weapons and apparel this pawn owns. Optional filter: `weapons` or `armor`. Needs RICS ownership turned on. Shows up to 10 of each | `!mypawn owned` |
+| `disown` | Clears ownership so anyone can use the item. Use a number from `!mypawn owned`, or the item name | `!mypawn disown 2` |
 
 **Tip:** Click the subcommand names above to jump directly to their section.
 

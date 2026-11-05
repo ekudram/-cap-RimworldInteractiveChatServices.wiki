@@ -88,7 +88,7 @@ Changes save automatically.
 - For Biotech, be careful with very strong xenotypes.
 - Match prices to how fast your viewers earn coins.
 
-Viewers use `!pawn`, `!races`, and `!xenotype` commands.
+Viewers use `!pawn`, `!races`, and `!xenotypes`. `!xenotypes` with no race lists Human. `!xenotypes <race>` lists that race. The chat name is `xenotypes`.
 
 ---
 

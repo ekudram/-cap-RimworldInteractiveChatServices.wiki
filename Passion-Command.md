@@ -45,14 +45,16 @@ Passionate pawns level skills **way faster**, become experts quicker, and stay h
 
 You bet coins → RNG roll decides outcome:
 
-- **Success** ✅ → Gain minor passion or upgrade minor → burning in the skill
-- **Critical Success** 🎉 → Guaranteed upgrade (or new passion) — big win!
+- **Success** ✅
+  - Named skill: no flame becomes one, one flame becomes two. Already two flames: no change.
+  - No skill named: if the pawn has a one-flame skill, one of those becomes two. If they have no flames, one skill gains a single flame. If every passion is already two flames, no change.
+- **Critical Success** 🎉 → The skill lands on **two flames**. No flame jumps straight to two. One flame becomes two. A skill that is already at two flames stays there. A random crit never turns two flames back into one. (RICS 1.55)
 - **Failure** 💔 → Nothing happens, coins lost
-- **Critical Failure** 💥 → Lose an existing passion (or gain a useless one like Artistic) — ouch!
+- **Critical Failure** 💥 → A passion can be removed, or a low-value skill can gain one flame
 
 **Odds improve with bigger bets** (up to your max settings), but crit fails get less punishing on high wagers.
 
-**Your pawn must be alive and assigned** — use !join / !mypawn first.
+**Your pawn must be alive and assigned** — buy one with `!pawn`, then check them with `!mypawn`.
 
 ---
 
